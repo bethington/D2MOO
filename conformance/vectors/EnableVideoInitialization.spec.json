@@ -1,27 +1,13 @@
 {
   "name": "EnableVideoInitialization",
-  "addr": 1873748272,
+  "addr": 1873814544,
   "callconv": "stdcall",
   "ret": "void",
   "args": [],
   "compare": [],
   "vectors": [
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
     {}
   ],
   "module": "D2Client.dll",
-  "rva": 270640
+  "rva": 336912
 }

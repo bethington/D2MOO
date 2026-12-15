@@ -37,6 +37,7 @@
 #include <cstring>
 #include <atomic>
 #include "detours.h"
+#include "d2patch.h"   // D2Instance_CrashDir -- per-instance crash directory
 
 namespace
 {
@@ -124,8 +125,10 @@ namespace
 		if (g_dir[0])
 			return;
 		// Next to the other behavioural artefacts, so a crash record lands where
-		// someone already looks.
-		lstrcpynA(g_dir, "C:\\Users\\benam\\source\\cpp\\D2MOO\\conformance\\behavioral\\crashes", MAX_PATH);
+		// someone already looks. Per-INSTANCE: a second Game.exe writes to
+		// ...\crashes.1 so two copies faulting at once do not interleave records
+		// into one directory (the slot suffix is baked into D2Instance_CrashDir).
+		lstrcpynA(g_dir, D2Instance_CrashDir(), MAX_PATH);
 		CreateDirectoryA(g_dir, nullptr);
 	}
 
@@ -342,7 +345,7 @@ namespace
 		SYSTEMTIME st{};
 		GetLocalTime(&st);
 		char path[MAX_PATH] = { 0 };
-		wsprintfA(path, "%s\crash_%04d%02d%02d_%02d%02d%02d_%03d.dmp",
+		wsprintfA(path, "%s\\crash_%04d%02d%02d_%02d%02d%02d_%03d.dmp",
 		          g_dir, st.wYear, st.wMonth, st.wDay,
 		          st.wHour, st.wMinute, st.wSecond, st.wMilliseconds);
 

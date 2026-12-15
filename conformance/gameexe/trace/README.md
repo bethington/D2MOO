@@ -1,3 +1,13 @@
+> **RETIRED 2026-08-16 — see [`../README.md`](../README.md).**
+> This harness is superseded by `reimpl`-style differential `/call` against a
+> running fleet member (`d2-decomp/plans/04-equivalence-tail.md`). It is kept, not
+> deleted. `EQUIVALENCE_FINDING.md` beside it is the most useful thing here and is
+> preserved verbatim in `d2-decomp/plans/archive/d2moo-gameexe/`: it is a
+> *correction*, recording that an earlier claim of instruction-level equivalence
+> was a debugger artifact. Nothing below is edited.
+
+---
+
 # Game.exe behavioural tracer (CONF_TRACE) — **working**
 
 **Do not run this while a real Diablo II is open.** Diablo II permits one

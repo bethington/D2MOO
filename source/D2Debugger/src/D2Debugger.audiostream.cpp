@@ -53,9 +53,15 @@ extern "C" int  D2AudioCap_ReadRing(unsigned long long* cursor, short* out,
                                     int maxFrames, int backlogFrames,
                                     unsigned long* dropped);
 
+// Per-instance audio port (D2Debugger.patchcore.cpp): 8791 for slot 0, +10 per
+// slot after. A hardcoded 8791 would make a SECOND instance's audio stream
+// collide with the FIRST instance's -- the same singleton assumption the slot
+// system exists to remove.
+extern "C" int D2Instance_AudioPort(void);
+
 namespace
 {
-	constexpr int  kPort = 8791;
+	int  AudioPort() { return D2Instance_AudioPort(); }
 	constexpr int  kMaxClients = 4;
 	// 1024 samples = 23 ms per FLAC frame. Small blocks cost a little ratio and
 	// buy latency, which is the right trade for interactive remote play; the
@@ -435,7 +441,7 @@ extern "C" void D2AudioStream_Start()
 
 	sockaddr_in addr{};
 	addr.sin_family = AF_INET;
-	addr.sin_port = htons(kPort);
+	addr.sin_port = htons((unsigned short)AudioPort());
 	// LOOPBACK ONLY. This ships the game's audio; it is not going on the LAN
 	// until there is an authentication story. Tunnel it deliberately.
 	inet_pton(AF_INET, "127.0.0.1", &addr.sin_addr);
@@ -451,7 +457,11 @@ extern "C" void D2AudioStream_Start()
 	g_run.store(true, std::memory_order_relaxed);
 	g_acceptThread = CreateThread(nullptr, 0, AcceptThread, nullptr, 0, nullptr);
 	g_thread = CreateThread(nullptr, 0, StreamThread, nullptr, 0, nullptr);
-	Log("listening on 127.0.0.1:8791");
+	{
+		char msg[64];
+		_snprintf_s(msg, sizeof(msg), _TRUNCATE, "listening on 127.0.0.1:%d", AudioPort());
+		Log(msg);
+	}
 }
 
 extern "C" void D2AudioStream_SetEnabled(int on)
@@ -464,7 +474,7 @@ extern "C" void D2AudioStream_Stats(int* port, int* clients, int* enabled,
                                     unsigned long* bytesSent, unsigned long* dropped,
                                     unsigned long* joins)
 {
-	if (port)      *port = kPort;
+	if (port)      *port = AudioPort();
 	if (enabled)   *enabled = g_enabled.load(std::memory_order_relaxed) ? 1 : 0;
 	if (encoderOk) *encoderOk = g_encoderOk.load(std::memory_order_relaxed);
 	if (framesEncoded) *framesEncoded = (unsigned long)g_framesEncoded.load(std::memory_order_relaxed);

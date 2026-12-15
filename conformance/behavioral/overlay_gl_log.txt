@@ -2586,3 +2586,4103 @@
 [vinput] input mode VIRTUAL
 [hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
 [probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] restored windowed 1000x800 at 128,128
+[hostwindow] WM_SIZE -> client 1112x753
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 2560x1440
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[probe] gl/dwm install commit=0
+[hostwindow] fill drifted to 2560x1440 (want 3840x2160) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 3840x2160 (fill mode ON)
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 746x1380 (fill mode ON)
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] fill drifted to 746x1380 (want 2560x1440) -- re-asserting (1/8)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] restored windowed 1000x800 at 128,128
+[hostwindow] WM_SIZE -> client 1112x753
+[hostwindow] WM_SIZE -> client 1113x753
+[hostwindow] WM_SIZE -> client 1114x753
+[hostwindow] WM_SIZE -> client 1115x753
+[hostwindow] WM_SIZE -> client 1116x753
+[hostwindow] WM_SIZE -> client 1120x753
+[hostwindow] WM_SIZE -> client 1124x753
+[hostwindow] WM_SIZE -> client 1132x753
+[hostwindow] WM_SIZE -> client 1147x753
+[hostwindow] WM_SIZE -> client 1178x753
+[hostwindow] WM_SIZE -> client 1223x753
+[hostwindow] WM_SIZE -> client 1248x753
+[hostwindow] WM_SIZE -> client 1287x753
+[hostwindow] WM_SIZE -> client 1330x753
+[hostwindow] WM_SIZE -> client 1345x753
+[hostwindow] WM_SIZE -> client 1385x753
+[hostwindow] WM_SIZE -> client 1410x753
+[hostwindow] WM_SIZE -> client 1443x753
+[hostwindow] WM_SIZE -> client 1482x753
+[hostwindow] WM_SIZE -> client 1498x753
+[hostwindow] WM_SIZE -> client 1543x753
+[hostwindow] WM_SIZE -> client 1576x753
+[hostwindow] WM_SIZE -> client 1608x753
+[hostwindow] WM_SIZE -> client 1637x753
+[hostwindow] WM_SIZE -> client 1654x753
+[hostwindow] WM_SIZE -> client 1682x753
+[hostwindow] WM_SIZE -> client 1692x753
+[hostwindow] WM_SIZE -> client 1703x753
+[hostwindow] WM_SIZE -> client 1712x753
+[hostwindow] WM_SIZE -> client 1723x753
+[hostwindow] WM_SIZE -> client 1729x753
+[hostwindow] WM_SIZE -> client 1741x753
+[hostwindow] WM_SIZE -> client 1753x753
+[hostwindow] WM_SIZE -> client 1762x753
+[hostwindow] WM_SIZE -> client 1771x753
+[hostwindow] WM_SIZE -> client 1776x753
+[hostwindow] WM_SIZE -> client 1777x753
+[hostwindow] WM_SIZE -> client 1778x753
+[hostwindow] WM_SIZE -> client 1779x753
+[hostwindow] WM_SIZE -> client 1781x753
+[hostwindow] WM_SIZE -> client 1783x753
+[hostwindow] WM_SIZE -> client 1790x753
+[hostwindow] WM_SIZE -> client 1797x753
+[hostwindow] WM_SIZE -> client 1801x753
+[hostwindow] WM_SIZE -> client 1804x753
+[hostwindow] WM_SIZE -> client 1807x753
+[hostwindow] WM_SIZE -> client 1809x753
+[hostwindow] WM_SIZE -> client 1813x753
+[hostwindow] WM_SIZE -> client 1826x753
+[hostwindow] WM_SIZE -> client 1838x753
+[hostwindow] WM_SIZE -> client 1847x753
+[hostwindow] WM_SIZE -> client 1852x753
+[hostwindow] WM_SIZE -> client 1854x753
+[hostwindow] WM_SIZE -> client 1855x753
+[hostwindow] WM_SIZE -> client 1856x753
+[hostwindow] WM_SIZE -> client 2560x1351
+[hostwindow] WM_SIZE -> client 1856x753
+[hostwindow] WM_SIZE -> client 1855x753
+[hostwindow] WM_SIZE -> client 1854x753
+[hostwindow] WM_SIZE -> client 1853x753
+[hostwindow] WM_SIZE -> client 1852x753
+[hostwindow] WM_SIZE -> client 1851x753
+[hostwindow] WM_SIZE -> client 1845x753
+[hostwindow] WM_SIZE -> client 1837x753
+[hostwindow] WM_SIZE -> client 1825x753
+[hostwindow] WM_SIZE -> client 1808x753
+[hostwindow] WM_SIZE -> client 1791x753
+[hostwindow] WM_SIZE -> client 1769x753
+[hostwindow] WM_SIZE -> client 1754x753
+[hostwindow] WM_SIZE -> client 1736x753
+[hostwindow] WM_SIZE -> client 1723x753
+[hostwindow] WM_SIZE -> client 1697x753
+[hostwindow] WM_SIZE -> client 1679x753
+[hostwindow] WM_SIZE -> client 1662x753
+[hostwindow] WM_SIZE -> client 1641x753
+[hostwindow] WM_SIZE -> client 1632x753
+[hostwindow] WM_SIZE -> client 1617x753
+[hostwindow] WM_SIZE -> client 1610x753
+[hostwindow] WM_SIZE -> client 1605x753
+[hostwindow] WM_SIZE -> client 1601x753
+[hostwindow] WM_SIZE -> client 1599x753
+[hostwindow] WM_SIZE -> client 1598x753
+[hostwindow] WM_SIZE -> client 1597x753
+[hostwindow] WM_SIZE -> client 1593x753
+[hostwindow] WM_SIZE -> client 1588x753
+[hostwindow] WM_SIZE -> client 1581x753
+[hostwindow] WM_SIZE -> client 1574x753
+[hostwindow] WM_SIZE -> client 1571x753
+[hostwindow] WM_SIZE -> client 1565x753
+[hostwindow] WM_SIZE -> client 1561x753
+[hostwindow] WM_SIZE -> client 1556x753
+[hostwindow] WM_SIZE -> client 1554x753
+[hostwindow] WM_SIZE -> client 1549x753
+[hostwindow] WM_SIZE -> client 1546x753
+[hostwindow] WM_SIZE -> client 1544x753
+[hostwindow] WM_SIZE -> client 1542x753
+[hostwindow] WM_SIZE -> client 1539x753
+[hostwindow] WM_SIZE -> client 1537x753
+[hostwindow] WM_SIZE -> client 1535x753
+[hostwindow] WM_SIZE -> client 1532x753
+[hostwindow] WM_SIZE -> client 1530x753
+[hostwindow] WM_SIZE -> client 1528x753
+[hostwindow] WM_SIZE -> client 1527x753
+[hostwindow] WM_SIZE -> client 1524x753
+[hostwindow] WM_SIZE -> client 1522x753
+[hostwindow] WM_SIZE -> client 1521x753
+[hostwindow] WM_SIZE -> client 1520x753
+[hostwindow] WM_SIZE -> client 1519x753
+[hostwindow] WM_SIZE -> client 1518x753
+[hostwindow] WM_SIZE -> client 1517x753
+[hostwindow] WM_SIZE -> client 1515x753
+[hostwindow] WM_SIZE -> client 1514x753
+[hostwindow] WM_SIZE -> client 1511x753
+[hostwindow] WM_SIZE -> client 1508x753
+[hostwindow] WM_SIZE -> client 1505x753
+[hostwindow] WM_SIZE -> client 1504x753
+[hostwindow] WM_SIZE -> client 1503x753
+[hostwindow] WM_SIZE -> client 1501x753
+[hostwindow] WM_SIZE -> client 1500x753
+[hostwindow] WM_SIZE -> client 1499x753
+[hostwindow] WM_SIZE -> client 1498x753
+[hostwindow] WM_SIZE -> client 1497x753
+[hostwindow] WM_SIZE -> client 1496x753
+[hostwindow] WM_SIZE -> client 1495x753
+[hostwindow] WM_SIZE -> client 1494x753
+[hostwindow] WM_SIZE -> client 1493x753
+[hostwindow] WM_SIZE -> client 1492x753
+[hostwindow] WM_SIZE -> client 1491x753
+[hostwindow] WM_SIZE -> client 1490x753
+[hostwindow] WM_SIZE -> client 1489x753
+[hostwindow] WM_SIZE -> client 1488x753
+[hostwindow] WM_SIZE -> client 1487x753
+[hostwindow] WM_SIZE -> client 1486x753
+[hostwindow] WM_SIZE -> client 1485x753
+[hostwindow] WM_SIZE -> client 1484x753
+[hostwindow] WM_SIZE -> client 1483x753
+[hostwindow] WM_SIZE -> client 1482x753
+[hostwindow] WM_SIZE -> client 1481x753
+[hostwindow] WM_SIZE -> client 1480x753
+[hostwindow] WM_SIZE -> client 1479x753
+[hostwindow] WM_SIZE -> client 1478x753
+[hostwindow] WM_SIZE -> client 1477x753
+[hostwindow] WM_SIZE -> client 1476x753
+[hostwindow] WM_SIZE -> client 1475x753
+[hostwindow] WM_SIZE -> client 1474x753
+[hostwindow] WM_SIZE -> client 1475x753
+[hostwindow] WM_SIZE -> client 1476x753
+[hostwindow] WM_SIZE -> client 1477x753
+[hostwindow] WM_SIZE -> client 1478x753
+[hostwindow] WM_SIZE -> client 1479x753
+[hostwindow] WM_SIZE -> client 1483x753
+[hostwindow] WM_SIZE -> client 1502x753
+[hostwindow] WM_SIZE -> client 1532x753
+[hostwindow] WM_SIZE -> client 1545x753
+[hostwindow] WM_SIZE -> client 1550x753
+[hostwindow] WM_SIZE -> client 1553x753
+[hostwindow] WM_SIZE -> client 0x0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 0x0
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 0x0
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 0x0
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1278x1341
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[audiocap] render device up (WASAPI shared, event-driven)
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1113x1333
+[hostwindow] WM_SIZE -> client 1114x1333
+[hostwindow] WM_SIZE -> client 1119x1333
+[hostwindow] WM_SIZE -> client 1124x1333
+[hostwindow] WM_SIZE -> client 1127x1333
+[hostwindow] WM_SIZE -> client 1131x1333
+[hostwindow] WM_SIZE -> client 1139x1333
+[hostwindow] WM_SIZE -> client 1149x1333
+[hostwindow] WM_SIZE -> client 1168x1333
+[hostwindow] WM_SIZE -> client 1182x1333
+[hostwindow] WM_SIZE -> client 1188x1333
+[hostwindow] WM_SIZE -> client 1198x1333
+[hostwindow] WM_SIZE -> client 1203x1333
+[hostwindow] WM_SIZE -> client 1210x1333
+[hostwindow] WM_SIZE -> client 1213x1333
+[hostwindow] WM_SIZE -> client 1218x1333
+[hostwindow] WM_SIZE -> client 1225x1333
+[hostwindow] WM_SIZE -> client 1229x1333
+[hostwindow] WM_SIZE -> client 1235x1333
+[hostwindow] WM_SIZE -> client 1241x1333
+[hostwindow] WM_SIZE -> client 1248x1333
+[hostwindow] WM_SIZE -> client 1251x1333
+[hostwindow] WM_SIZE -> client 1257x1333
+[hostwindow] WM_SIZE -> client 1261x1333
+[hostwindow] WM_SIZE -> client 1263x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] restored windowed 1000x800 at 32,32
+[hostwindow] WM_SIZE -> client 1112x753
+[hostwindow] WM_SIZE -> client 1106x736
+[hostwindow] WM_SIZE -> client 1558x1056
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gdi install commit=0
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[audiocap] render device up (WASAPI shared, event-driven)
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1558x1868
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1112x718
+[hostwindow] WM_SIZE -> client 1112x719
+[hostwindow] WM_SIZE -> client 1112x720
+[hostwindow] WM_SIZE -> client 1112x721
+[hostwindow] WM_SIZE -> client 1112x722
+[hostwindow] WM_SIZE -> client 1112x724
+[hostwindow] WM_SIZE -> client 1112x725
+[hostwindow] WM_SIZE -> client 1112x727
+[hostwindow] WM_SIZE -> client 1112x731
+[hostwindow] WM_SIZE -> client 1112x733
+[hostwindow] WM_SIZE -> client 1112x736
+[hostwindow] WM_SIZE -> client 1112x741
+[hostwindow] WM_SIZE -> client 1112x746
+[hostwindow] WM_SIZE -> client 1112x748
+[hostwindow] WM_SIZE -> client 1112x753
+[hostwindow] WM_SIZE -> client 1112x756
+[hostwindow] WM_SIZE -> client 1112x761
+[hostwindow] WM_SIZE -> client 1112x764
+[hostwindow] WM_SIZE -> client 1112x768
+[hostwindow] WM_SIZE -> client 1112x775
+[hostwindow] WM_SIZE -> client 1112x778
+[hostwindow] WM_SIZE -> client 1112x784
+[hostwindow] WM_SIZE -> client 1112x788
+[hostwindow] WM_SIZE -> client 1112x793
+[hostwindow] WM_SIZE -> client 1112x797
+[hostwindow] WM_SIZE -> client 1112x806
+[hostwindow] WM_SIZE -> client 1112x811
+[hostwindow] WM_SIZE -> client 1112x816
+[hostwindow] WM_SIZE -> client 1112x819
+[hostwindow] WM_SIZE -> client 1112x826
+[hostwindow] WM_SIZE -> client 1112x833
+[hostwindow] WM_SIZE -> client 1112x841
+[hostwindow] WM_SIZE -> client 1112x846
+[hostwindow] WM_SIZE -> client 1112x851
+[hostwindow] WM_SIZE -> client 1112x862
+[hostwindow] WM_SIZE -> client 1112x871
+[hostwindow] WM_SIZE -> client 1112x881
+[hostwindow] WM_SIZE -> client 1112x885
+[hostwindow] WM_SIZE -> client 1112x890
+[hostwindow] WM_SIZE -> client 1112x900
+[hostwindow] WM_SIZE -> client 1112x910
+[hostwindow] WM_SIZE -> client 1112x919
+[hostwindow] WM_SIZE -> client 1112x925
+[hostwindow] WM_SIZE -> client 1112x936
+[hostwindow] WM_SIZE -> client 1112x945
+[hostwindow] WM_SIZE -> client 1112x954
+[hostwindow] WM_SIZE -> client 1112x958
+[hostwindow] WM_SIZE -> client 1112x961
+[hostwindow] WM_SIZE -> client 1112x968
+[hostwindow] WM_SIZE -> client 1112x976
+[hostwindow] WM_SIZE -> client 1112x985
+[hostwindow] WM_SIZE -> client 1112x988
+[hostwindow] WM_SIZE -> client 1112x997
+[hostwindow] WM_SIZE -> client 1112x1003
+[hostwindow] WM_SIZE -> client 1112x1009
+[hostwindow] WM_SIZE -> client 1112x1013
+[hostwindow] WM_SIZE -> client 1112x1019
+[hostwindow] WM_SIZE -> client 1112x1024
+[hostwindow] WM_SIZE -> client 1112x1028
+[hostwindow] WM_SIZE -> client 1112x1030
+[hostwindow] WM_SIZE -> client 1112x1034
+[hostwindow] WM_SIZE -> client 1112x1038
+[hostwindow] WM_SIZE -> client 1112x1041
+[hostwindow] WM_SIZE -> client 1112x1042
+[hostwindow] WM_SIZE -> client 1112x1044
+[hostwindow] WM_SIZE -> client 1112x1045
+[hostwindow] WM_SIZE -> client 1112x1046
+[hostwindow] WM_SIZE -> client 1112x1047
+[hostwindow] WM_SIZE -> client 1112x1046
+[hostwindow] WM_SIZE -> client 1112x1044
+[hostwindow] WM_SIZE -> client 1112x1040
+[hostwindow] WM_SIZE -> client 1112x1036
+[hostwindow] WM_SIZE -> client 1112x1037
+[hostwindow] WM_SIZE -> client 1112x1038
+[hostwindow] WM_SIZE -> client 1112x1040
+[hostwindow] WM_SIZE -> client 1112x1042
+[hostwindow] WM_SIZE -> client 1112x1043
+[hostwindow] WM_SIZE -> client 1112x1045
+[hostwindow] WM_SIZE -> client 1112x1048
+[hostwindow] WM_SIZE -> client 1112x1051
+[hostwindow] WM_SIZE -> client 1112x1053
+[hostwindow] WM_SIZE -> client 1112x1057
+[hostwindow] WM_SIZE -> client 1112x1061
+[hostwindow] WM_SIZE -> client 1112x1066
+[hostwindow] WM_SIZE -> client 1112x1071
+[hostwindow] WM_SIZE -> client 1112x1075
+[hostwindow] WM_SIZE -> client 1112x1078
+[hostwindow] WM_SIZE -> client 1112x1081
+[hostwindow] WM_SIZE -> client 1112x1085
+[hostwindow] WM_SIZE -> client 1112x1089
+[hostwindow] WM_SIZE -> client 1112x1093
+[hostwindow] WM_SIZE -> client 1112x1095
+[hostwindow] WM_SIZE -> client 1112x1100
+[hostwindow] WM_SIZE -> client 1112x1103
+[hostwindow] WM_SIZE -> client 1112x1105
+[hostwindow] WM_SIZE -> client 1112x1110
+[hostwindow] WM_SIZE -> client 1112x1114
+[hostwindow] WM_SIZE -> client 1112x1118
+[hostwindow] WM_SIZE -> client 1112x1119
+[hostwindow] WM_SIZE -> client 1112x1123
+[hostwindow] WM_SIZE -> client 1112x1127
+[hostwindow] WM_SIZE -> client 1112x1129
+[hostwindow] WM_SIZE -> client 1112x1132
+[hostwindow] WM_SIZE -> client 1112x1134
+[hostwindow] WM_SIZE -> client 1112x1137
+[hostwindow] WM_SIZE -> client 1112x1138
+[hostwindow] WM_SIZE -> client 1112x1141
+[hostwindow] WM_SIZE -> client 1112x1143
+[hostwindow] WM_SIZE -> client 1112x1146
+[hostwindow] WM_SIZE -> client 1112x1147
+[hostwindow] WM_SIZE -> client 1112x1151
+[hostwindow] WM_SIZE -> client 1112x1154
+[hostwindow] WM_SIZE -> client 1112x1158
+[hostwindow] WM_SIZE -> client 1112x1160
+[hostwindow] WM_SIZE -> client 1112x1163
+[hostwindow] WM_SIZE -> client 1112x1166
+[hostwindow] WM_SIZE -> client 1112x1171
+[hostwindow] WM_SIZE -> client 1112x1173
+[hostwindow] WM_SIZE -> client 1112x1175
+[hostwindow] WM_SIZE -> client 1112x1179
+[hostwindow] WM_SIZE -> client 1112x1183
+[hostwindow] WM_SIZE -> client 1112x1189
+[hostwindow] WM_SIZE -> client 1112x1191
+[hostwindow] WM_SIZE -> client 1112x1195
+[hostwindow] WM_SIZE -> client 1112x1198
+[hostwindow] WM_SIZE -> client 1112x1203
+[hostwindow] WM_SIZE -> client 1112x1205
+[hostwindow] WM_SIZE -> client 1112x1206
+[hostwindow] WM_SIZE -> client 1112x1212
+[hostwindow] WM_SIZE -> client 1112x1214
+[hostwindow] WM_SIZE -> client 1112x1216
+[hostwindow] WM_SIZE -> client 1112x1217
+[hostwindow] WM_SIZE -> client 1112x1218
+[hostwindow] WM_SIZE -> client 1112x1219
+[hostwindow] WM_SIZE -> client 1112x1218
+[hostwindow] WM_SIZE -> client 1112x1217
+[hostwindow] WM_SIZE -> client 1112x1216
+[hostwindow] WM_SIZE -> client 1112x1215
+[hostwindow] WM_SIZE -> client 1112x1214
+[hostwindow] WM_SIZE -> client 1112x1213
+[hostwindow] WM_SIZE -> client 1112x1212
+[hostwindow] WM_SIZE -> client 1112x1213
+[hostwindow] WM_SIZE -> client 1112x1214
+[hostwindow] WM_SIZE -> client 1112x1215
+[hostwindow] WM_SIZE -> client 1112x1216
+[hostwindow] WM_SIZE -> client 1112x1217
+[hostwindow] WM_SIZE -> client 1113x1219
+[hostwindow] WM_SIZE -> client 1113x1220
+[hostwindow] WM_SIZE -> client 1113x1222
+[hostwindow] WM_SIZE -> client 1113x1224
+[hostwindow] WM_SIZE -> client 1114x1226
+[hostwindow] WM_SIZE -> client 1114x1229
+[hostwindow] WM_SIZE -> client 1115x1230
+[hostwindow] WM_SIZE -> client 1115x1232
+[hostwindow] WM_SIZE -> client 1116x1233
+[hostwindow] WM_SIZE -> client 1116x1235
+[hostwindow] WM_SIZE -> client 1117x1237
+[hostwindow] WM_SIZE -> client 1118x1239
+[hostwindow] WM_SIZE -> client 1118x1241
+[hostwindow] WM_SIZE -> client 1119x1241
+[hostwindow] WM_SIZE -> client 1119x1243
+[hostwindow] WM_SIZE -> client 1119x1244
+[hostwindow] WM_SIZE -> client 1119x1245
+[hostwindow] WM_SIZE -> client 1120x1246
+[hostwindow] WM_SIZE -> client 1120x1247
+[hostwindow] WM_SIZE -> client 1120x1248
+[hostwindow] WM_SIZE -> client 1120x1249
+[hostwindow] WM_SIZE -> client 1121x1250
+[hostwindow] WM_SIZE -> client 1121x1251
+[hostwindow] WM_SIZE -> client 1121x1252
+[hostwindow] WM_SIZE -> client 1121x1253
+[hostwindow] WM_SIZE -> client 1121x1254
+[hostwindow] WM_SIZE -> client 1121x1255
+[hostwindow] WM_SIZE -> client 1121x1256
+[hostwindow] WM_SIZE -> client 1121x1257
+[hostwindow] WM_SIZE -> client 1122x1258
+[hostwindow] WM_SIZE -> client 1122x1259
+[hostwindow] WM_SIZE -> client 1122x1260
+[hostwindow] WM_SIZE -> client 1122x1261
+[hostwindow] WM_SIZE -> client 1122x1262
+[hostwindow] WM_SIZE -> client 1122x1264
+[hostwindow] WM_SIZE -> client 1122x1265
+[hostwindow] WM_SIZE -> client 1123x1266
+[hostwindow] WM_SIZE -> client 1123x1267
+[hostwindow] WM_SIZE -> client 1124x1269
+[hostwindow] WM_SIZE -> client 1125x1270
+[hostwindow] WM_SIZE -> client 1125x1272
+[hostwindow] WM_SIZE -> client 1125x1273
+[hostwindow] WM_SIZE -> client 1126x1274
+[hostwindow] WM_SIZE -> client 1126x1275
+[hostwindow] WM_SIZE -> client 1126x1276
+[hostwindow] WM_SIZE -> client 1127x1276
+[hostwindow] WM_SIZE -> client 1127x1277
+[hostwindow] WM_SIZE -> client 1127x1278
+[hostwindow] WM_SIZE -> client 1128x1278
+[hostwindow] WM_SIZE -> client 1128x1279
+[hostwindow] WM_SIZE -> client 1128x1280
+[hostwindow] WM_SIZE -> client 1128x1281
+[hostwindow] WM_SIZE -> client 1128x1282
+[hostwindow] WM_SIZE -> client 1129x1282
+[hostwindow] WM_SIZE -> client 1129x1283
+[hostwindow] WM_SIZE -> client 1130x1283
+[hostwindow] WM_SIZE -> client 1130x1284
+[hostwindow] WM_SIZE -> client 1130x1285
+[hostwindow] WM_SIZE -> client 1131x1285
+[hostwindow] WM_SIZE -> client 1131x1286
+[hostwindow] WM_SIZE -> client 1131x1287
+[hostwindow] WM_SIZE -> client 1131x1288
+[hostwindow] WM_SIZE -> client 1132x1288
+[hostwindow] WM_SIZE -> client 1132x1289
+[hostwindow] WM_SIZE -> client 1132x1290
+[hostwindow] WM_SIZE -> client 1133x1290
+[hostwindow] WM_SIZE -> client 1133x1291
+[hostwindow] WM_SIZE -> client 1133x1292
+[hostwindow] WM_SIZE -> client 1134x1292
+[hostwindow] WM_SIZE -> client 1134x1293
+[hostwindow] WM_SIZE -> client 1134x1294
+[hostwindow] WM_SIZE -> client 1134x1295
+[hostwindow] WM_SIZE -> client 1134x1296
+[hostwindow] WM_SIZE -> client 1134x1297
+[hostwindow] WM_SIZE -> client 1135x1297
+[hostwindow] WM_SIZE -> client 1135x1298
+[hostwindow] WM_SIZE -> client 1136x1298
+[hostwindow] WM_SIZE -> client 1137x1298
+[hostwindow] WM_SIZE -> client 1138x1298
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1006
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6E740630 SetCursorPos=6E740678 ClipCursor=6E7406C0 GetAsyncKeyState=6E740708 GetKeyState=6E740750
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[vinput] install commit=0 GetCursorPos=6E740630 SetCursorPos=6E740678 ClipCursor=6E7406C0 GetAsyncKeyState=6E740708 GetKeyState=6E740750
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[vinput] install commit=0 GetCursorPos=6E740480 SetCursorPos=6E7404C8 ClipCursor=6E740510 GetAsyncKeyState=6E740558 GetKeyState=6E7405A0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[vinput] install commit=0 GetCursorPos=6FD40120 SetCursorPos=6FD40168 ClipCursor=6FD401B0 GetAsyncKeyState=6FD401F8 GetKeyState=6FD40240
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x718
+[hostwindow] WM_SIZE -> client 1113x719
+[hostwindow] WM_SIZE -> client 1115x721
+[hostwindow] WM_SIZE -> client 1117x724
+[hostwindow] WM_SIZE -> client 1122x728
+[hostwindow] WM_SIZE -> client 1127x733
+[hostwindow] WM_SIZE -> client 1132x737
+[hostwindow] WM_SIZE -> client 1137x743
+[hostwindow] WM_SIZE -> client 1142x748
+[hostwindow] WM_SIZE -> client 1148x754
+[hostwindow] WM_SIZE -> client 1150x757
+[hostwindow] WM_SIZE -> client 1156x764
+[hostwindow] WM_SIZE -> client 1163x772
+[hostwindow] WM_SIZE -> client 1167x776
+[hostwindow] WM_SIZE -> client 1171x781
+[hostwindow] WM_SIZE -> client 1179x789
+[hostwindow] WM_SIZE -> client 1187x798
+[hostwindow] WM_SIZE -> client 1195x807
+[hostwindow] WM_SIZE -> client 1199x811
+[hostwindow] WM_SIZE -> client 1203x815
+[hostwindow] WM_SIZE -> client 1213x825
+[hostwindow] WM_SIZE -> client 1220x832
+[hostwindow] WM_SIZE -> client 1231x842
+[hostwindow] WM_SIZE -> client 1236x846
+[hostwindow] WM_SIZE -> client 1249x857
+[hostwindow] WM_SIZE -> client 1256x862
+[hostwindow] WM_SIZE -> client 1273x873
+[hostwindow] WM_SIZE -> client 1282x880
+[hostwindow] WM_SIZE -> client 1304x893
+[hostwindow] WM_SIZE -> client 1328x907
+[hostwindow] WM_SIZE -> client 1335x911
+[hostwindow] WM_SIZE -> client 1342x916
+[hostwindow] WM_SIZE -> client 1355x924
+[hostwindow] WM_SIZE -> client 1372x935
+[hostwindow] WM_SIZE -> client 1381x940
+[hostwindow] WM_SIZE -> client 1393x947
+[hostwindow] WM_SIZE -> client 1416x960
+[hostwindow] WM_SIZE -> client 1437x973
+[hostwindow] WM_SIZE -> client 1462x986
+[hostwindow] WM_SIZE -> client 1478x995
+[hostwindow] WM_SIZE -> client 1487x1001
+[hostwindow] WM_SIZE -> client 1510x1015
+[hostwindow] WM_SIZE -> client 1524x1024
+[hostwindow] WM_SIZE -> client 1535x1031
+[hostwindow] WM_SIZE -> client 1548x1039
+[hostwindow] WM_SIZE -> client 1555x1044
+[hostwindow] WM_SIZE -> client 1570x1053
+[hostwindow] WM_SIZE -> client 1579x1059
+[hostwindow] WM_SIZE -> client 1587x1063
+[hostwindow] WM_SIZE -> client 1603x1074
+[hostwindow] WM_SIZE -> client 1611x1078
+[hostwindow] WM_SIZE -> client 1632x1090
+[hostwindow] WM_SIZE -> client 1641x1095
+[hostwindow] WM_SIZE -> client 1654x1102
+[hostwindow] WM_SIZE -> client 1669x1110
+[hostwindow] WM_SIZE -> client 1677x1114
+[hostwindow] WM_SIZE -> client 1689x1119
+[hostwindow] WM_SIZE -> client 1696x1121
+[hostwindow] WM_SIZE -> client 1700x1122
+[hostwindow] WM_SIZE -> client 1702x1122
+[hostwindow] WM_SIZE -> client 1703x1123
+[hostwindow] WM_SIZE -> client 1706x1124
+[hostwindow] WM_SIZE -> client 1707x1124
+[hostwindow] WM_SIZE -> client 1709x1125
+[hostwindow] WM_SIZE -> client 1712x1125
+[hostwindow] WM_SIZE -> client 1714x1125
+[hostwindow] WM_SIZE -> client 1716x1126
+[hostwindow] WM_SIZE -> client 1721x1127
+[hostwindow] WM_SIZE -> client 1723x1127
+[hostwindow] WM_SIZE -> client 1726x1127
+[hostwindow] WM_SIZE -> client 1728x1127
+[hostwindow] WM_SIZE -> client 1732x1127
+[hostwindow] WM_SIZE -> client 1736x1127
+[hostwindow] WM_SIZE -> client 1739x1127
+[hostwindow] WM_SIZE -> client 1743x1127
+[hostwindow] WM_SIZE -> client 1747x1127
+[hostwindow] WM_SIZE -> client 1753x1127
+[hostwindow] WM_SIZE -> client 1760x1127
+[hostwindow] WM_SIZE -> client 1769x1126
+[hostwindow] WM_SIZE -> client 1773x1126
+[hostwindow] WM_SIZE -> client 1778x1126
+[hostwindow] WM_SIZE -> client 1787x1125
+[hostwindow] WM_SIZE -> client 1792x1125
+[hostwindow] WM_SIZE -> client 1801x1124
+[hostwindow] WM_SIZE -> client 1809x1123
+[hostwindow] WM_SIZE -> client 1815x1123
+[hostwindow] WM_SIZE -> client 1819x1123
+[hostwindow] WM_SIZE -> client 1828x1123
+[hostwindow] WM_SIZE -> client 1833x1123
+[hostwindow] WM_SIZE -> client 1836x1123
+[hostwindow] WM_SIZE -> client 1839x1123
+[hostwindow] WM_SIZE -> client 1840x1123
+[hostwindow] WM_SIZE -> client 1842x1123
+[hostwindow] WM_SIZE -> client 1844x1123
+[hostwindow] WM_SIZE -> client 1845x1123
+[hostwindow] WM_SIZE -> client 1845x1122
+[hostwindow] WM_SIZE -> client 1844x1122
+[hostwindow] WM_SIZE -> client 1843x1120
+[hostwindow] WM_SIZE -> client 1842x1119
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE40480 SetCursorPos=6DE404C8 ClipCursor=6DE40510 GetAsyncKeyState=6DE40558 GetKeyState=6DE405A0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE40480 SetCursorPos=6DE404C8 ClipCursor=6DE40510 GetAsyncKeyState=6DE40558 GetKeyState=6DE405A0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[vinput] install commit=0 GetCursorPos=6DE40480 SetCursorPos=6DE404C8 ClipCursor=6DE40510 GetAsyncKeyState=6DE40558 GetKeyState=6DE405A0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1113x1333
+[hostwindow] WM_SIZE -> client 1114x1333
+[hostwindow] WM_SIZE -> client 1115x1333
+[hostwindow] WM_SIZE -> client 1116x1333
+[hostwindow] WM_SIZE -> client 1117x1333
+[hostwindow] WM_SIZE -> client 1120x1333
+[hostwindow] WM_SIZE -> client 1128x1333
+[hostwindow] WM_SIZE -> client 1132x1333
+[hostwindow] WM_SIZE -> client 1140x1333
+[hostwindow] WM_SIZE -> client 1146x1333
+[hostwindow] WM_SIZE -> client 1156x1333
+[hostwindow] WM_SIZE -> client 1161x1333
+[hostwindow] WM_SIZE -> client 1171x1333
+[hostwindow] WM_SIZE -> client 1183x1333
+[hostwindow] WM_SIZE -> client 1195x1333
+[hostwindow] WM_SIZE -> client 1206x1333
+[hostwindow] WM_SIZE -> client 1231x1333
+[hostwindow] WM_SIZE -> client 1252x1333
+[hostwindow] WM_SIZE -> client 1273x1333
+[hostwindow] WM_SIZE -> client 1305x1333
+[hostwindow] WM_SIZE -> client 1318x1333
+[hostwindow] WM_SIZE -> client 1354x1333
+[hostwindow] WM_SIZE -> client 1389x1333
+[hostwindow] WM_SIZE -> client 1403x1333
+[hostwindow] WM_SIZE -> client 1428x1333
+[hostwindow] WM_SIZE -> client 1449x1333
+[hostwindow] WM_SIZE -> client 1474x1333
+[hostwindow] WM_SIZE -> client 1488x1333
+[hostwindow] WM_SIZE -> client 1497x1333
+[hostwindow] WM_SIZE -> client 1522x1333
+[hostwindow] WM_SIZE -> client 1542x1333
+[hostwindow] WM_SIZE -> client 1564x1333
+[hostwindow] WM_SIZE -> client 1574x1333
+[hostwindow] WM_SIZE -> client 1598x1333
+[hostwindow] WM_SIZE -> client 1627x1333
+[hostwindow] WM_SIZE -> client 1654x1333
+[hostwindow] WM_SIZE -> client 1688x1333
+[hostwindow] WM_SIZE -> client 1707x1333
+[hostwindow] WM_SIZE -> client 1724x1333
+[hostwindow] WM_SIZE -> client 1731x1333
+[hostwindow] WM_SIZE -> client 1742x1333
+[hostwindow] WM_SIZE -> client 1748x1333
+[hostwindow] WM_SIZE -> client 1756x1333
+[hostwindow] WM_SIZE -> client 1759x1333
+[hostwindow] WM_SIZE -> client 1766x1333
+[hostwindow] WM_SIZE -> client 1769x1333
+[hostwindow] WM_SIZE -> client 1774x1333
+[hostwindow] WM_SIZE -> client 1777x1333
+[hostwindow] WM_SIZE -> client 1779x1333
+[hostwindow] WM_SIZE -> client 1785x1333
+[hostwindow] WM_SIZE -> client 1790x1333
+[hostwindow] WM_SIZE -> client 1794x1333
+[hostwindow] WM_SIZE -> client 1797x1333
+[hostwindow] WM_SIZE -> client 1801x1333
+[hostwindow] WM_SIZE -> client 1803x1333
+[hostwindow] WM_SIZE -> client 1802x1333
+[hostwindow] WM_SIZE -> client 1801x1333
+[hostwindow] WM_SIZE -> client 1799x1333
+[hostwindow] WM_SIZE -> client 1796x1333
+[hostwindow] WM_SIZE -> client 1794x1333
+[hostwindow] WM_SIZE -> client 1794x1332
+[hostwindow] WM_SIZE -> client 1794x1331
+[hostwindow] WM_SIZE -> client 1794x1330
+[hostwindow] WM_SIZE -> client 1794x1329
+[hostwindow] WM_SIZE -> client 1794x1327
+[hostwindow] WM_SIZE -> client 1794x1326
+[hostwindow] WM_SIZE -> client 1794x1324
+[hostwindow] WM_SIZE -> client 1794x1322
+[hostwindow] WM_SIZE -> client 1794x1319
+[hostwindow] WM_SIZE -> client 1794x1316
+[hostwindow] WM_SIZE -> client 1794x1312
+[hostwindow] WM_SIZE -> client 1794x1302
+[hostwindow] WM_SIZE -> client 1794x1296
+[hostwindow] WM_SIZE -> client 1794x1292
+[hostwindow] WM_SIZE -> client 1794x1280
+[hostwindow] WM_SIZE -> client 1794x1275
+[hostwindow] WM_SIZE -> client 1794x1262
+[hostwindow] WM_SIZE -> client 1794x1253
+[hostwindow] WM_SIZE -> client 1794x1243
+[hostwindow] WM_SIZE -> client 1794x1236
+[hostwindow] WM_SIZE -> client 1794x1227
+[hostwindow] WM_SIZE -> client 1794x1216
+[hostwindow] WM_SIZE -> client 1794x1203
+[hostwindow] WM_SIZE -> client 1794x1189
+[hostwindow] WM_SIZE -> client 1794x1180
+[hostwindow] WM_SIZE -> client 1794x1172
+[hostwindow] WM_SIZE -> client 1794x1157
+[hostwindow] WM_SIZE -> client 1794x1138
+[hostwindow] WM_SIZE -> client 1794x1121
+[hostwindow] WM_SIZE -> client 1794x1112
+[hostwindow] WM_SIZE -> client 1794x1103
+[hostwindow] WM_SIZE -> client 1794x1085
+[hostwindow] WM_SIZE -> client 1794x1071
+[hostwindow] WM_SIZE -> client 1794x1057
+[hostwindow] WM_SIZE -> client 1794x1051
+[hostwindow] WM_SIZE -> client 1794x1039
+[hostwindow] WM_SIZE -> client 1794x1023
+[hostwindow] WM_SIZE -> client 1794x1011
+[hostwindow] WM_SIZE -> client 1794x1002
+[hostwindow] WM_SIZE -> client 1794x995
+[hostwindow] WM_SIZE -> client 1794x982
+[hostwindow] WM_SIZE -> client 1794x969
+[hostwindow] WM_SIZE -> client 1794x955
+[hostwindow] WM_SIZE -> client 1794x948
+[hostwindow] WM_SIZE -> client 1794x943
+[hostwindow] WM_SIZE -> client 1794x929
+[hostwindow] WM_SIZE -> client 1794x920
+[hostwindow] WM_SIZE -> client 1794x911
+[hostwindow] WM_SIZE -> client 1794x906
+[hostwindow] WM_SIZE -> client 1794x896
+[hostwindow] WM_SIZE -> client 1794x891
+[hostwindow] WM_SIZE -> client 1794x883
+[hostwindow] WM_SIZE -> client 1794x876
+[hostwindow] WM_SIZE -> client 1794x871
+[hostwindow] WM_SIZE -> client 1794x867
+[hostwindow] WM_SIZE -> client 1794x856
+[hostwindow] WM_SIZE -> client 1794x848
+[hostwindow] WM_SIZE -> client 1794x840
+[hostwindow] WM_SIZE -> client 1794x836
+[hostwindow] WM_SIZE -> client 1794x833
+[hostwindow] WM_SIZE -> client 1794x825
+[hostwindow] WM_SIZE -> client 1794x820
+[hostwindow] WM_SIZE -> client 1794x815
+[hostwindow] WM_SIZE -> client 1794x810
+[hostwindow] WM_SIZE -> client 1794x806
+[hostwindow] WM_SIZE -> client 1794x800
+[hostwindow] WM_SIZE -> client 1794x797
+[hostwindow] WM_SIZE -> client 1794x794
+[hostwindow] WM_SIZE -> client 1794x788
+[hostwindow] WM_SIZE -> client 1794x785
+[hostwindow] WM_SIZE -> client 1794x777
+[hostwindow] WM_SIZE -> client 1794x772
+[hostwindow] WM_SIZE -> client 1794x769
+[hostwindow] WM_SIZE -> client 1794x767
+[hostwindow] WM_SIZE -> client 1794x765
+[hostwindow] WM_SIZE -> client 1794x762
+[hostwindow] WM_SIZE -> client 1794x761
+[hostwindow] WM_SIZE -> client 1794x760
+[hostwindow] WM_SIZE -> client 1794x758
+[hostwindow] WM_SIZE -> client 1794x757
+[hostwindow] WM_SIZE -> client 1794x755
+[hostwindow] WM_SIZE -> client 1794x756
+[hostwindow] WM_SIZE -> client 1794x757
+[hostwindow] WM_SIZE -> client 1794x758
+[hostwindow] WM_SIZE -> client 1794x759
+[hostwindow] WM_SIZE -> client 1794x760
+[hostwindow] WM_SIZE -> client 1794x761
+[hostwindow] WM_SIZE -> client 1794x762
+[hostwindow] WM_SIZE -> client 1794x763
+[hostwindow] WM_SIZE -> client 1794x764
+[hostwindow] WM_SIZE -> client 1794x765
+[hostwindow] WM_SIZE -> client 1794x766
+[hostwindow] WM_SIZE -> client 1794x767
+[hostwindow] WM_SIZE -> client 1794x769
+[hostwindow] WM_SIZE -> client 1794x771
+[hostwindow] WM_SIZE -> client 1794x772
+[hostwindow] WM_SIZE -> client 1794x774
+[hostwindow] WM_SIZE -> client 1794x777
+[hostwindow] WM_SIZE -> client 1794x780
+[hostwindow] WM_SIZE -> client 1794x783
+[hostwindow] WM_SIZE -> client 1794x784
+[hostwindow] WM_SIZE -> client 1794x787
+[hostwindow] WM_SIZE -> client 1794x790
+[hostwindow] WM_SIZE -> client 1794x793
+[hostwindow] WM_SIZE -> client 1794x798
+[hostwindow] WM_SIZE -> client 1794x800
+[hostwindow] WM_SIZE -> client 1794x805
+[hostwindow] WM_SIZE -> client 1794x809
+[hostwindow] WM_SIZE -> client 1794x814
+[hostwindow] WM_SIZE -> client 1794x817
+[hostwindow] WM_SIZE -> client 1794x820
+[hostwindow] WM_SIZE -> client 1794x825
+[hostwindow] WM_SIZE -> client 1794x829
+[hostwindow] WM_SIZE -> client 1794x831
+[hostwindow] WM_SIZE -> client 1794x833
+[hostwindow] WM_SIZE -> client 1794x839
+[hostwindow] WM_SIZE -> client 1794x844
+[hostwindow] WM_SIZE -> client 1794x850
+[hostwindow] WM_SIZE -> client 1794x855
+[hostwindow] WM_SIZE -> client 1794x859
+[hostwindow] WM_SIZE -> client 1794x870
+[hostwindow] WM_SIZE -> client 1794x877
+[hostwindow] WM_SIZE -> client 1794x880
+[hostwindow] WM_SIZE -> client 1794x884
+[hostwindow] WM_SIZE -> client 1794x895
+[hostwindow] WM_SIZE -> client 1794x900
+[hostwindow] WM_SIZE -> client 1794x903
+[hostwindow] WM_SIZE -> client 1794x907
+[hostwindow] WM_SIZE -> client 1794x913
+[hostwindow] WM_SIZE -> client 1794x918
+[hostwindow] WM_SIZE -> client 1794x924
+[hostwindow] WM_SIZE -> client 1794x929
+[hostwindow] WM_SIZE -> client 1794x934
+[hostwindow] WM_SIZE -> client 1794x946
+[hostwindow] WM_SIZE -> client 1794x956
+[hostwindow] WM_SIZE -> client 1794x967
+[hostwindow] WM_SIZE -> client 1794x974
+[hostwindow] WM_SIZE -> client 1794x982
+[hostwindow] WM_SIZE -> client 1794x994
+[hostwindow] WM_SIZE -> client 1794x1005
+[hostwindow] WM_SIZE -> client 1794x1017
+[hostwindow] WM_SIZE -> client 1794x1023
+[hostwindow] WM_SIZE -> client 1794x1033
+[hostwindow] WM_SIZE -> client 1794x1045
+[hostwindow] WM_SIZE -> client 1794x1055
+[hostwindow] WM_SIZE -> client 1794x1062
+[hostwindow] WM_SIZE -> client 1794x1075
+[hostwindow] WM_SIZE -> client 1794x1086
+[hostwindow] WM_SIZE -> client 1794x1096
+[hostwindow] WM_SIZE -> client 1794x1103
+[hostwindow] WM_SIZE -> client 1794x1109
+[hostwindow] WM_SIZE -> client 1794x1120
+[hostwindow] WM_SIZE -> client 1794x1130
+[hostwindow] WM_SIZE -> client 1794x1135
+[hostwindow] WM_SIZE -> client 1794x1139
+[hostwindow] WM_SIZE -> client 1794x1147
+[hostwindow] WM_SIZE -> client 1794x1154
+[hostwindow] WM_SIZE -> client 1794x1161
+[hostwindow] WM_SIZE -> client 1794x1164
+[hostwindow] WM_SIZE -> client 1794x1171
+[hostwindow] WM_SIZE -> client 1794x1177
+[hostwindow] WM_SIZE -> client 1794x1182
+[hostwindow] WM_SIZE -> client 1794x1187
+[hostwindow] WM_SIZE -> client 1794x1190
+[hostwindow] WM_SIZE -> client 1794x1196
+[hostwindow] WM_SIZE -> client 1794x1200
+[hostwindow] WM_SIZE -> client 1794x1203
+[hostwindow] WM_SIZE -> client 1794x1205
+[hostwindow] WM_SIZE -> client 1794x1208
+[hostwindow] WM_SIZE -> client 1794x1211
+[hostwindow] WM_SIZE -> client 1794x1214
+[hostwindow] WM_SIZE -> client 1794x1217
+[hostwindow] WM_SIZE -> client 1794x1219
+[hostwindow] WM_SIZE -> client 1794x1222
+[hostwindow] WM_SIZE -> client 1794x1225
+[hostwindow] WM_SIZE -> client 1794x1229
+[hostwindow] WM_SIZE -> client 1794x1231
+[hostwindow] WM_SIZE -> client 1794x1234
+[hostwindow] WM_SIZE -> client 1794x1239
+[hostwindow] WM_SIZE -> client 1794x1241
+[hostwindow] WM_SIZE -> client 1794x1244
+[hostwindow] WM_SIZE -> client 1794x1247
+[hostwindow] WM_SIZE -> client 1794x1249
+[hostwindow] WM_SIZE -> client 1794x1252
+[hostwindow] WM_SIZE -> client 1794x1254
+[hostwindow] WM_SIZE -> client 1794x1256
+[hostwindow] WM_SIZE -> client 1794x1259
+[hostwindow] WM_SIZE -> client 1794x1261
+[hostwindow] WM_SIZE -> client 1794x1264
+[hostwindow] WM_SIZE -> client 1794x1266
+[hostwindow] WM_SIZE -> client 1794x1269
+[hostwindow] WM_SIZE -> client 1794x1273
+[hostwindow] WM_SIZE -> client 1794x1275
+[hostwindow] WM_SIZE -> client 1794x1278
+[hostwindow] WM_SIZE -> client 1794x1281
+[hostwindow] WM_SIZE -> client 1794x1286
+[hostwindow] WM_SIZE -> client 1794x1289
+[hostwindow] WM_SIZE -> client 1794x1291
+[hostwindow] WM_SIZE -> client 1794x1308
+[hostwindow] WM_SIZE -> client 1794x1311
+[hostwindow] WM_SIZE -> client 1794x1314
+[hostwindow] WM_SIZE -> client 1794x1317
+[hostwindow] WM_SIZE -> client 1794x1320
+[hostwindow] WM_SIZE -> client 1794x1325
+[hostwindow] WM_SIZE -> client 1794x1328
+[hostwindow] WM_SIZE -> client 1794x1331
+[hostwindow] WM_SIZE -> client 1794x1332
+[hostwindow] WM_SIZE -> client 1794x1334
+[hostwindow] WM_SIZE -> client 1794x1336
+[hostwindow] WM_SIZE -> client 1794x1338
+[hostwindow] WM_SIZE -> client 1794x1340
+[hostwindow] WM_SIZE -> client 1794x1341
+[hostwindow] WM_SIZE -> client 1794x1342
+[hostwindow] WM_SIZE -> client 1794x1343
+[hostwindow] WM_SIZE -> client 1794x1344
+[hostwindow] WM_SIZE -> client 1794x1345
+[hostwindow] WM_SIZE -> client 1794x1346
+[hostwindow] WM_SIZE -> client 1794x1347
+[hostwindow] WM_SIZE -> client 1794x1348
+[hostwindow] WM_SIZE -> client 1794x1349
+[hostwindow] WM_SIZE -> client 1794x1350
+[hostwindow] WM_SIZE -> client 1794x1351
+[hostwindow] WM_SIZE -> client 1794x1352
+[hostwindow] WM_SIZE -> client 1794x1353
+[hostwindow] WM_SIZE -> client 1794x1352
+[hostwindow] WM_SIZE -> client 1794x1351
+[hostwindow] WM_SIZE -> client 1794x1350
+[hostwindow] WM_SIZE -> client 1794x1348
+[hostwindow] WM_SIZE -> client 1794x1346
+[hostwindow] WM_SIZE -> client 1794x1341
+[hostwindow] WM_SIZE -> client 1794x1339
+[hostwindow] WM_SIZE -> client 1794x1334
+[hostwindow] WM_SIZE -> client 1794x1332
+[hostwindow] WM_SIZE -> client 1794x1331
+[hostwindow] WM_SIZE -> client 1794x1330
+[hostwindow] WM_SIZE -> client 1794x1329
+[hostwindow] WM_SIZE -> client 1794x1328
+[hostwindow] WM_SIZE -> client 1794x1327
+[hostwindow] WM_SIZE -> client 1794x1326
+[hostwindow] WM_SIZE -> client 1794x1325
+[hostwindow] WM_SIZE -> client 1794x1324
+[hostwindow] WM_SIZE -> client 1794x1325
+[hostwindow] WM_SIZE -> client 1794x1326
+[hostwindow] WM_SIZE -> client 1794x1327
+[hostwindow] WM_SIZE -> client 1794x1329
+[hostwindow] WM_SIZE -> client 1794x1331
+[hostwindow] WM_SIZE -> client 1794x1332
+[hostwindow] WM_SIZE -> client 1794x1333
+[hostwindow] WM_SIZE -> client 1794x1334
+[hostwindow] WM_SIZE -> client 1794x1335
+[hostwindow] WM_SIZE -> client 1794x1336
+[hostwindow] WM_SIZE -> client 1794x1337
+[hostwindow] WM_SIZE -> client 1794x1338
+[hostwindow] WM_SIZE -> client 1794x1337
+[hostwindow] WM_SIZE -> client 1794x1336
+[hostwindow] WM_SIZE -> client 1794x1335
+[hostwindow] WM_SIZE -> client 1794x1334
+[hostwindow] WM_SIZE -> client 1794x1333
+[hostwindow] WM_SIZE -> client 1794x1332
+[hostwindow] WM_SIZE -> client 1794x1331
+[hostwindow] WM_SIZE -> client 1794x1341
+[hostwindow] WM_SIZE -> client 1793x1341
+[hostwindow] WM_SIZE -> client 1792x1341
+[hostwindow] WM_SIZE -> client 1791x1341
+[hostwindow] WM_SIZE -> client 1790x1341
+[hostwindow] WM_SIZE -> client 1789x1341
+[hostwindow] WM_SIZE -> client 1787x1341
+[hostwindow] WM_SIZE -> client 1785x1341
+[hostwindow] WM_SIZE -> client 1781x1341
+[hostwindow] WM_SIZE -> client 1778x1341
+[hostwindow] WM_SIZE -> client 1772x1341
+[hostwindow] WM_SIZE -> client 1767x1341
+[hostwindow] WM_SIZE -> client 1760x1341
+[hostwindow] WM_SIZE -> client 1752x1341
+[hostwindow] WM_SIZE -> client 1745x1341
+[hostwindow] WM_SIZE -> client 1729x1341
+[hostwindow] WM_SIZE -> client 1716x1341
+[hostwindow] WM_SIZE -> client 1704x1341
+[hostwindow] WM_SIZE -> client 1692x1341
+[hostwindow] WM_SIZE -> client 1683x1341
+[hostwindow] WM_SIZE -> client 1664x1341
+[hostwindow] WM_SIZE -> client 1652x1341
+[hostwindow] WM_SIZE -> client 1634x1341
+[hostwindow] WM_SIZE -> client 1615x1341
+[hostwindow] WM_SIZE -> client 1609x1341
+[hostwindow] WM_SIZE -> client 1589x1341
+[hostwindow] WM_SIZE -> client 1570x1341
+[hostwindow] WM_SIZE -> client 1557x1341
+[hostwindow] WM_SIZE -> client 1532x1341
+[hostwindow] WM_SIZE -> client 1512x1341
+[hostwindow] WM_SIZE -> client 1488x1341
+[hostwindow] WM_SIZE -> client 1471x1341
+[hostwindow] WM_SIZE -> client 1455x1341
+[hostwindow] WM_SIZE -> client 1424x1341
+[hostwindow] WM_SIZE -> client 1411x1341
+[hostwindow] WM_SIZE -> client 1399x1341
+[hostwindow] WM_SIZE -> client 1373x1341
+[hostwindow] WM_SIZE -> client 1354x1341
+[hostwindow] WM_SIZE -> client 1339x1341
+[hostwindow] WM_SIZE -> client 1313x1341
+[hostwindow] WM_SIZE -> client 1307x1341
+[hostwindow] WM_SIZE -> client 1298x1341
+[hostwindow] WM_SIZE -> client 1279x1341
+[hostwindow] WM_SIZE -> client 1267x1341
+[hostwindow] WM_SIZE -> client 1260x1341
+[hostwindow] WM_SIZE -> client 1238x1341
+[hostwindow] WM_SIZE -> client 1230x1341
+[hostwindow] WM_SIZE -> client 1212x1341
+[hostwindow] WM_SIZE -> client 1203x1341
+[hostwindow] WM_SIZE -> client 1188x1341
+[hostwindow] WM_SIZE -> client 1178x1341
+[hostwindow] WM_SIZE -> client 1168x1341
+[hostwindow] WM_SIZE -> client 1161x1341
+[hostwindow] WM_SIZE -> client 1153x1341
+[hostwindow] WM_SIZE -> client 1148x1341
+[hostwindow] WM_SIZE -> client 1145x1341
+[hostwindow] WM_SIZE -> client 1141x1341
+[hostwindow] WM_SIZE -> client 1140x1341
+[hostwindow] WM_SIZE -> client 1138x1341
+[hostwindow] WM_SIZE -> client 1136x1341
+[hostwindow] WM_SIZE -> client 1134x1341
+[hostwindow] WM_SIZE -> client 1131x1341
+[hostwindow] WM_SIZE -> client 1128x1341
+[hostwindow] WM_SIZE -> client 1126x1341
+[hostwindow] WM_SIZE -> client 1121x1341
+[hostwindow] WM_SIZE -> client 1112x1341
+[hostwindow] WM_SIZE -> client 1106x1341
+[hostwindow] WM_SIZE -> client 1098x1341
+[hostwindow] WM_SIZE -> client 1090x1341
+[hostwindow] WM_SIZE -> client 1084x1341
+[hostwindow] WM_SIZE -> client 1075x1341
+[hostwindow] WM_SIZE -> client 1067x1341
+[hostwindow] WM_SIZE -> client 1061x1341
+[hostwindow] WM_SIZE -> client 1058x1341
+[hostwindow] WM_SIZE -> client 1052x1341
+[hostwindow] WM_SIZE -> client 1050x1341
+[hostwindow] WM_SIZE -> client 1047x1341
+[hostwindow] WM_SIZE -> client 1044x1341
+[hostwindow] WM_SIZE -> client 1042x1341
+[hostwindow] WM_SIZE -> client 1040x1341
+[hostwindow] WM_SIZE -> client 1037x1341
+[hostwindow] WM_SIZE -> client 1033x1341
+[hostwindow] WM_SIZE -> client 1028x1341
+[hostwindow] WM_SIZE -> client 1024x1341
+[hostwindow] WM_SIZE -> client 1020x1341
+[hostwindow] WM_SIZE -> client 1012x1341
+[hostwindow] WM_SIZE -> client 1005x1341
+[hostwindow] WM_SIZE -> client 997x1341
+[hostwindow] WM_SIZE -> client 993x1341
+[hostwindow] WM_SIZE -> client 990x1341
+[hostwindow] WM_SIZE -> client 984x1341
+[hostwindow] WM_SIZE -> client 980x1341
+[hostwindow] WM_SIZE -> client 978x1341
+[hostwindow] WM_SIZE -> client 974x1341
+[hostwindow] WM_SIZE -> client 971x1341
+[hostwindow] WM_SIZE -> client 967x1341
+[hostwindow] WM_SIZE -> client 962x1341
+[hostwindow] WM_SIZE -> client 959x1341
+[hostwindow] WM_SIZE -> client 953x1341
+[hostwindow] WM_SIZE -> client 948x1341
+[hostwindow] WM_SIZE -> client 937x1341
+[hostwindow] WM_SIZE -> client 928x1341
+[hostwindow] WM_SIZE -> client 921x1341
+[hostwindow] WM_SIZE -> client 916x1341
+[hostwindow] WM_SIZE -> client 913x1341
+[hostwindow] WM_SIZE -> client 908x1341
+[hostwindow] WM_SIZE -> client 906x1341
+[hostwindow] WM_SIZE -> client 903x1341
+[hostwindow] WM_SIZE -> client 901x1341
+[hostwindow] WM_SIZE -> client 900x1341
+[hostwindow] WM_SIZE -> client 897x1341
+[hostwindow] WM_SIZE -> client 896x1341
+[hostwindow] WM_SIZE -> client 897x1341
+[hostwindow] WM_SIZE -> client 898x1341
+[hostwindow] WM_SIZE -> client 899x1341
+[hostwindow] WM_SIZE -> client 901x1341
+[hostwindow] WM_SIZE -> client 904x1341
+[hostwindow] WM_SIZE -> client 905x1341
+[hostwindow] WM_SIZE -> client 912x1341
+[hostwindow] WM_SIZE -> client 918x1341
+[hostwindow] WM_SIZE -> client 926x1341
+[hostwindow] WM_SIZE -> client 933x1341
+[hostwindow] WM_SIZE -> client 940x1341
+[hostwindow] WM_SIZE -> client 951x1341
+[hostwindow] WM_SIZE -> client 957x1341
+[hostwindow] WM_SIZE -> client 964x1341
+[hostwindow] WM_SIZE -> client 976x1341
+[hostwindow] WM_SIZE -> client 984x1341
+[hostwindow] WM_SIZE -> client 993x1341
+[hostwindow] WM_SIZE -> client 1014x1341
+[hostwindow] WM_SIZE -> client 1034x1341
+[hostwindow] WM_SIZE -> client 1049x1341
+[hostwindow] WM_SIZE -> client 1058x1341
+[hostwindow] WM_SIZE -> client 1074x1341
+[hostwindow] WM_SIZE -> client 1088x1341
+[hostwindow] WM_SIZE -> client 1105x1341
+[hostwindow] WM_SIZE -> client 1114x1341
+[hostwindow] WM_SIZE -> client 1130x1341
+[hostwindow] WM_SIZE -> client 1138x1341
+[hostwindow] WM_SIZE -> client 1144x1341
+[hostwindow] WM_SIZE -> client 1147x1341
+[hostwindow] WM_SIZE -> client 1148x1341
+[hostwindow] WM_SIZE -> client 1149x1341
+[hostwindow] WM_SIZE -> client 1148x1341
+[hostwindow] WM_SIZE -> client 1147x1341
+[hostwindow] WM_SIZE -> client 1146x1341
+[hostwindow] WM_SIZE -> client 1145x1341
+[hostwindow] WM_SIZE -> client 1144x1341
+[hostwindow] WM_SIZE -> client 1143x1341
+[hostwindow] WM_SIZE -> client 1142x1341
+[hostwindow] WM_SIZE -> client 1141x1341
+[hostwindow] WM_SIZE -> client 1140x1341
+[hostwindow] WM_SIZE -> client 1139x1341
+[hostwindow] WM_SIZE -> client 1138x1341
+[hostwindow] WM_SIZE -> client 1137x1341
+[hostwindow] WM_SIZE -> client 1136x1341
+[hostwindow] WM_SIZE -> client 1135x1341
+[hostwindow] WM_SIZE -> client 1134x1341
+[hostwindow] WM_SIZE -> client 1133x1341
+[hostwindow] WM_SIZE -> client 1132x1341
+[hostwindow] WM_SIZE -> client 1131x1341
+[hostwindow] WM_SIZE -> client 1130x1341
+[hostwindow] WM_SIZE -> client 1129x1341
+[hostwindow] WM_SIZE -> client 1128x1341
+[hostwindow] WM_SIZE -> client 1127x1341
+[hostwindow] WM_SIZE -> client 1126x1341
+[hostwindow] WM_SIZE -> client 1125x1341
+[hostwindow] WM_SIZE -> client 1124x1341
+[hostwindow] WM_SIZE -> client 1123x1341
+[hostwindow] WM_SIZE -> client 1122x1341
+[hostwindow] WM_SIZE -> client 1121x1341
+[hostwindow] WM_SIZE -> client 1120x1341
+[hostwindow] WM_SIZE -> client 1119x1341
+[hostwindow] WM_SIZE -> client 1118x1341
+[hostwindow] WM_SIZE -> client 1117x1341
+[hostwindow] WM_SIZE -> client 1115x1341
+[hostwindow] WM_SIZE -> client 1114x1341
+[hostwindow] WM_SIZE -> client 1113x1341
+[hostwindow] WM_SIZE -> client 1112x1341
+[hostwindow] WM_SIZE -> client 1111x1341
+[hostwindow] WM_SIZE -> client 1110x1341
+[hostwindow] WM_SIZE -> client 1109x1341
+[hostwindow] WM_SIZE -> client 1108x1341
+[hostwindow] WM_SIZE -> client 1107x1341
+[hostwindow] WM_SIZE -> client 1106x1341
+[hostwindow] WM_SIZE -> client 1105x1341
+[hostwindow] WM_SIZE -> client 1104x1341
+[hostwindow] WM_SIZE -> client 1103x1341
+[hostwindow] WM_SIZE -> client 1102x1341
+[hostwindow] WM_SIZE -> client 1101x1341
+[hostwindow] WM_SIZE -> client 1100x1341
+[hostwindow] WM_SIZE -> client 1099x1341
+[hostwindow] WM_SIZE -> client 1112x1341
+[hostwindow] WM_SIZE -> client 1111x1341
+[hostwindow] WM_SIZE -> client 1110x1341
+[hostwindow] WM_SIZE -> client 1109x1341
+[hostwindow] WM_SIZE -> client 1108x1341
+[hostwindow] WM_SIZE -> client 1107x1341
+[hostwindow] WM_SIZE -> client 1106x1341
+[hostwindow] WM_SIZE -> client 1105x1341
+[hostwindow] WM_SIZE -> client 1104x1341
+[hostwindow] WM_SIZE -> client 1103x1341
+[hostwindow] WM_SIZE -> client 1102x1341
+[hostwindow] WM_SIZE -> client 1112x1341
+[hostwindow] WM_SIZE -> client 1113x1341
+[hostwindow] WM_SIZE -> client 1114x1341
+[hostwindow] WM_SIZE -> client 1115x1341
+[hostwindow] WM_SIZE -> client 1116x1341
+[hostwindow] WM_SIZE -> client 1117x1341
+[hostwindow] WM_SIZE -> client 1118x1341
+[hostwindow] WM_SIZE -> client 1119x1341
+[hostwindow] WM_SIZE -> client 1120x1341
+[hostwindow] WM_SIZE -> client 1121x1341
+[hostwindow] WM_SIZE -> client 1122x1341
+[hostwindow] WM_SIZE -> client 1123x1341
+[hostwindow] WM_SIZE -> client 1124x1341
+[hostwindow] WM_SIZE -> client 1125x1341
+[hostwindow] WM_SIZE -> client 1126x1341
+[hostwindow] WM_SIZE -> client 1127x1341
+[hostwindow] WM_SIZE -> client 1128x1341
+[hostwindow] WM_SIZE -> client 1129x1341
+[hostwindow] WM_SIZE -> client 1130x1341
+[hostwindow] WM_SIZE -> client 1131x1341
+[hostwindow] WM_SIZE -> client 1132x1341
+[hostwindow] WM_SIZE -> client 1133x1341
+[hostwindow] WM_SIZE -> client 1135x1341
+[hostwindow] WM_SIZE -> client 1136x1341
+[hostwindow] WM_SIZE -> client 1137x1341
+[hostwindow] WM_SIZE -> client 1138x1341
+[hostwindow] WM_SIZE -> client 1139x1341
+[hostwindow] WM_SIZE -> client 1140x1341
+[hostwindow] WM_SIZE -> client 1141x1341
+[hostwindow] WM_SIZE -> client 1142x1341
+[hostwindow] WM_SIZE -> client 1143x1341
+[hostwindow] WM_SIZE -> client 1144x1341
+[hostwindow] WM_SIZE -> client 1145x1341
+[hostwindow] WM_SIZE -> client 1147x1341
+[hostwindow] WM_SIZE -> client 1149x1341
+[hostwindow] WM_SIZE -> client 1153x1341
+[hostwindow] WM_SIZE -> client 1156x1341
+[hostwindow] WM_SIZE -> client 1160x1341
+[hostwindow] WM_SIZE -> client 1164x1341
+[hostwindow] WM_SIZE -> client 1165x1341
+[hostwindow] WM_SIZE -> client 1168x1341
+[hostwindow] WM_SIZE -> client 1171x1341
+[hostwindow] WM_SIZE -> client 1173x1341
+[hostwindow] WM_SIZE -> client 1175x1341
+[hostwindow] WM_SIZE -> client 1176x1341
+[hostwindow] WM_SIZE -> client 1177x1341
+[hostwindow] WM_SIZE -> client 1179x1341
+[hostwindow] WM_SIZE -> client 1180x1341
+[hostwindow] WM_SIZE -> client 1181x1341
+[hostwindow] WM_SIZE -> client 1183x1341
+[hostwindow] WM_SIZE -> client 1184x1341
+[hostwindow] WM_SIZE -> client 1186x1341
+[hostwindow] WM_SIZE -> client 1188x1341
+[hostwindow] WM_SIZE -> client 1191x1341
+[hostwindow] WM_SIZE -> client 1194x1341
+[hostwindow] WM_SIZE -> client 1195x1341
+[hostwindow] WM_SIZE -> client 1201x1341
+[hostwindow] WM_SIZE -> client 1205x1341
+[hostwindow] WM_SIZE -> client 1208x1341
+[hostwindow] WM_SIZE -> client 1212x1341
+[hostwindow] WM_SIZE -> client 1215x1341
+[hostwindow] WM_SIZE -> client 1221x1341
+[hostwindow] WM_SIZE -> client 1225x1341
+[hostwindow] WM_SIZE -> client 1227x1341
+[hostwindow] WM_SIZE -> client 1226x1341
+[hostwindow] WM_SIZE -> client 1227x1341
+[hostwindow] WM_SIZE -> client 1228x1341
+[hostwindow] WM_SIZE -> client 1229x1341
+[hostwindow] WM_SIZE -> client 1230x1341
+[hostwindow] WM_SIZE -> client 1232x1341
+[hostwindow] WM_SIZE -> client 1233x1341
+[hostwindow] WM_SIZE -> client 1236x1341
+[hostwindow] WM_SIZE -> client 1239x1341
+[hostwindow] WM_SIZE -> client 1246x1341
+[hostwindow] WM_SIZE -> client 1249x1341
+[hostwindow] WM_SIZE -> client 1252x1341
+[hostwindow] WM_SIZE -> client 1264x1341
+[hostwindow] WM_SIZE -> client 1267x1341
+[hostwindow] WM_SIZE -> client 1277x1341
+[hostwindow] WM_SIZE -> client 1282x1341
+[hostwindow] WM_SIZE -> client 1294x1341
+[hostwindow] WM_SIZE -> client 1299x1341
+[hostwindow] WM_SIZE -> client 1309x1341
+[hostwindow] WM_SIZE -> client 1325x1341
+[hostwindow] WM_SIZE -> client 1328x1341
+[hostwindow] WM_SIZE -> client 1348x1341
+[hostwindow] WM_SIZE -> client 1360x1341
+[hostwindow] WM_SIZE -> client 1372x1341
+[hostwindow] WM_SIZE -> client 1380x1341
+[hostwindow] WM_SIZE -> client 1387x1341
+[hostwindow] WM_SIZE -> client 1397x1341
+[hostwindow] WM_SIZE -> client 1409x1341
+[hostwindow] WM_SIZE -> client 1421x1341
+[hostwindow] WM_SIZE -> client 1427x1341
+[hostwindow] WM_SIZE -> client 1433x1341
+[hostwindow] WM_SIZE -> client 1442x1341
+[hostwindow] WM_SIZE -> client 1449x1341
+[hostwindow] WM_SIZE -> client 1457x1341
+[hostwindow] WM_SIZE -> client 1460x1341
+[hostwindow] WM_SIZE -> client 1464x1341
+[hostwindow] WM_SIZE -> client 1469x1341
+[hostwindow] WM_SIZE -> client 1473x1341
+[hostwindow] WM_SIZE -> client 1479x1341
+[hostwindow] WM_SIZE -> client 1482x1341
+[hostwindow] WM_SIZE -> client 1484x1341
+[hostwindow] WM_SIZE -> client 1489x1341
+[hostwindow] WM_SIZE -> client 1492x1341
+[hostwindow] WM_SIZE -> client 1493x1341
+[hostwindow] WM_SIZE -> client 1495x1341
+[hostwindow] WM_SIZE -> client 1496x1341
+[hostwindow] WM_SIZE -> client 1495x1341
+[hostwindow] WM_SIZE -> client 1496x1341
+[hostwindow] WM_SIZE -> client 1497x1341
+[hostwindow] WM_SIZE -> client 1498x1341
+[hostwindow] WM_SIZE -> client 1499x1341
+[hostwindow] WM_SIZE -> client 1501x1341
+[hostwindow] WM_SIZE -> client 1503x1341
+[hostwindow] WM_SIZE -> client 1504x1341
+[hostwindow] WM_SIZE -> client 1508x1341
+[hostwindow] WM_SIZE -> client 1511x1341
+[hostwindow] WM_SIZE -> client 1516x1341
+[hostwindow] WM_SIZE -> client 1517x1341
+[hostwindow] WM_SIZE -> client 1519x1341
+[hostwindow] WM_SIZE -> client 1526x1341
+[hostwindow] WM_SIZE -> client 1530x1341
+[hostwindow] WM_SIZE -> client 1534x1341
+[hostwindow] WM_SIZE -> client 1535x1341
+[hostwindow] WM_SIZE -> client 1540x1341
+[hostwindow] WM_SIZE -> client 1544x1341
+[hostwindow] WM_SIZE -> client 1546x1341
+[hostwindow] WM_SIZE -> client 1549x1341
+[hostwindow] WM_SIZE -> client 1551x1341
+[hostwindow] WM_SIZE -> client 1553x1341
+[hostwindow] WM_SIZE -> client 1554x1341
+[hostwindow] WM_SIZE -> client 1555x1341
+[hostwindow] WM_SIZE -> client 1557x1341
+[hostwindow] WM_SIZE -> client 1558x1341
+[hostwindow] WM_SIZE -> client 1559x1341
+[hostwindow] WM_SIZE -> client 1558x1341
+[hostwindow] WM_SIZE -> client 1557x1341
+[hostwindow] WM_SIZE -> client 1556x1341
+[hostwindow] WM_SIZE -> client 1555x1341
+[hostwindow] WM_SIZE -> client 1554x1341
+[hostwindow] WM_SIZE -> client 1552x1341
+[hostwindow] WM_SIZE -> client 1551x1341
+[hostwindow] WM_SIZE -> client 1550x1341
+[hostwindow] WM_SIZE -> client 1547x1341
+[hostwindow] WM_SIZE -> client 1544x1341
+[hostwindow] WM_SIZE -> client 1542x1341
+[hostwindow] WM_SIZE -> client 1541x1341
+[hostwindow] WM_SIZE -> client 1539x1341
+[hostwindow] WM_SIZE -> client 1538x1341
+[hostwindow] WM_SIZE -> client 1535x1341
+[hostwindow] WM_SIZE -> client 1532x1341
+[hostwindow] WM_SIZE -> client 1529x1341
+[hostwindow] WM_SIZE -> client 1528x1341
+[hostwindow] WM_SIZE -> client 1527x1341
+[hostwindow] WM_SIZE -> client 1525x1341
+[hostwindow] WM_SIZE -> client 1524x1341
+[hostwindow] WM_SIZE -> client 1522x1341
+[hostwindow] WM_SIZE -> client 1521x1341
+[hostwindow] WM_SIZE -> client 1520x1341
+[hostwindow] WM_SIZE -> client 1519x1341
+[hostwindow] WM_SIZE -> client 1518x1341
+[hostwindow] WM_SIZE -> client 1517x1341
+[hostwindow] WM_SIZE -> client 1516x1341
+[hostwindow] WM_SIZE -> client 1515x1341
+[hostwindow] WM_SIZE -> client 1514x1341
+[hostwindow] WM_SIZE -> client 1513x1341
+[hostwindow] WM_SIZE -> client 1512x1341
+[hostwindow] WM_SIZE -> client 1511x1341
+[hostwindow] WM_SIZE -> client 1509x1341
+[hostwindow] WM_SIZE -> client 1508x1341
+[hostwindow] WM_SIZE -> client 1506x1341
+[hostwindow] WM_SIZE -> client 1505x1341
+[hostwindow] WM_SIZE -> client 1504x1341
+[hostwindow] WM_SIZE -> client 1503x1341
+[hostwindow] WM_SIZE -> client 1501x1341
+[hostwindow] WM_SIZE -> client 1500x1341
+[hostwindow] WM_SIZE -> client 1499x1341
+[hostwindow] WM_SIZE -> client 1497x1341
+[hostwindow] WM_SIZE -> client 1496x1341
+[hostwindow] WM_SIZE -> client 1495x1341
+[hostwindow] WM_SIZE -> client 1494x1341
+[hostwindow] WM_SIZE -> client 1493x1341
+[hostwindow] WM_SIZE -> client 1492x1341
+[hostwindow] WM_SIZE -> client 1491x1341
+[hostwindow] WM_SIZE -> client 1490x1341
+[hostwindow] WM_SIZE -> client 1489x1341
+[hostwindow] WM_SIZE -> client 1488x1341
+[hostwindow] WM_SIZE -> client 1486x1341
+[hostwindow] WM_SIZE -> client 1484x1341
+[hostwindow] WM_SIZE -> client 1483x1341
+[hostwindow] WM_SIZE -> client 1482x1341
+[hostwindow] WM_SIZE -> client 1480x1341
+[hostwindow] WM_SIZE -> client 1478x1341
+[hostwindow] WM_SIZE -> client 1477x1341
+[hostwindow] WM_SIZE -> client 1475x1341
+[hostwindow] WM_SIZE -> client 1474x1341
+[hostwindow] WM_SIZE -> client 1472x1341
+[hostwindow] WM_SIZE -> client 1469x1341
+[hostwindow] WM_SIZE -> client 1466x1341
+[hostwindow] WM_SIZE -> client 1464x1341
+[hostwindow] WM_SIZE -> client 1462x1341
+[hostwindow] WM_SIZE -> client 1459x1341
+[hostwindow] WM_SIZE -> client 1457x1341
+[hostwindow] WM_SIZE -> client 1456x1341
+[hostwindow] WM_SIZE -> client 1454x1341
+[hostwindow] WM_SIZE -> client 1453x1341
+[hostwindow] WM_SIZE -> client 1452x1341
+[hostwindow] WM_SIZE -> client 1451x1341
+[hostwindow] WM_SIZE -> client 1450x1341
+[hostwindow] WM_SIZE -> client 1448x1341
+[hostwindow] WM_SIZE -> client 1446x1341
+[hostwindow] WM_SIZE -> client 1444x1341
+[hostwindow] WM_SIZE -> client 1442x1341
+[hostwindow] WM_SIZE -> client 1441x1341
+[hostwindow] WM_SIZE -> client 1440x1341
+[hostwindow] WM_SIZE -> client 1439x1341
+[hostwindow] WM_SIZE -> client 1438x1341
+[hostwindow] WM_SIZE -> client 1437x1341
+[hostwindow] WM_SIZE -> client 1436x1341
+[hostwindow] WM_SIZE -> client 1435x1341
+[hostwindow] WM_SIZE -> client 1433x1341
+[hostwindow] WM_SIZE -> client 1432x1341
+[hostwindow] WM_SIZE -> client 1431x1341
+[hostwindow] WM_SIZE -> client 1430x1341
+[hostwindow] WM_SIZE -> client 1429x1341
+[hostwindow] WM_SIZE -> client 1428x1341
+[hostwindow] WM_SIZE -> client 1427x1341
+[hostwindow] WM_SIZE -> client 1425x1341
+[hostwindow] WM_SIZE -> client 1424x1341
+[hostwindow] WM_SIZE -> client 1423x1341
+[hostwindow] WM_SIZE -> client 1422x1341
+[hostwindow] WM_SIZE -> client 1421x1341
+[hostwindow] WM_SIZE -> client 1420x1341
+[hostwindow] WM_SIZE -> client 1419x1341
+[hostwindow] WM_SIZE -> client 1418x1341
+[hostwindow] WM_SIZE -> client 1417x1341
+[hostwindow] WM_SIZE -> client 1416x1341
+[hostwindow] WM_SIZE -> client 1415x1341
+[hostwindow] WM_SIZE -> client 1414x1341
+[hostwindow] WM_SIZE -> client 1413x1341
+[hostwindow] WM_SIZE -> client 1411x1341
+[hostwindow] WM_SIZE -> client 1410x1341
+[hostwindow] WM_SIZE -> client 1409x1341
+[hostwindow] WM_SIZE -> client 1408x1341
+[hostwindow] WM_SIZE -> client 1407x1341
+[hostwindow] WM_SIZE -> client 1406x1341
+[hostwindow] WM_SIZE -> client 1405x1341
+[hostwindow] WM_SIZE -> client 1404x1341
+[hostwindow] WM_SIZE -> client 1403x1341
+[hostwindow] WM_SIZE -> client 1402x1341
+[hostwindow] WM_SIZE -> client 1401x1341
+[hostwindow] WM_SIZE -> client 1400x1341
+[hostwindow] WM_SIZE -> client 1399x1341
+[hostwindow] WM_SIZE -> client 1398x1341
+[hostwindow] WM_SIZE -> client 1397x1341
+[hostwindow] WM_SIZE -> client 1396x1341
+[hostwindow] WM_SIZE -> client 1395x1341
+[hostwindow] WM_SIZE -> client 1394x1341
+[hostwindow] WM_SIZE -> client 1393x1341
+[hostwindow] WM_SIZE -> client 1392x1341
+[hostwindow] WM_SIZE -> client 1391x1341
+[hostwindow] WM_SIZE -> client 1390x1341
+[hostwindow] WM_SIZE -> client 1389x1341
+[hostwindow] WM_SIZE -> client 1388x1341
+[vinput] install commit=0 GetCursorPos=6E7403F0 SetCursorPos=6E740438 ClipCursor=6E740480 GetAsyncKeyState=6E7404C8 GetKeyState=6E740510
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1113x717
+[hostwindow] WM_SIZE -> client 1113x718
+[hostwindow] WM_SIZE -> client 1113x719
+[hostwindow] WM_SIZE -> client 1114x719
+[hostwindow] WM_SIZE -> client 1114x720
+[hostwindow] WM_SIZE -> client 1114x722
+[hostwindow] WM_SIZE -> client 1116x724
+[hostwindow] WM_SIZE -> client 1117x726
+[hostwindow] WM_SIZE -> client 1119x730
+[hostwindow] WM_SIZE -> client 1120x732
+[hostwindow] WM_SIZE -> client 1122x735
+[hostwindow] WM_SIZE -> client 1123x737
+[hostwindow] WM_SIZE -> client 1126x740
+[hostwindow] WM_SIZE -> client 1128x743
+[hostwindow] WM_SIZE -> client 1130x747
+[hostwindow] WM_SIZE -> client 1132x749
+[hostwindow] WM_SIZE -> client 1137x756
+[hostwindow] WM_SIZE -> client 1141x761
+[hostwindow] WM_SIZE -> client 1143x764
+[hostwindow] WM_SIZE -> client 1146x768
+[hostwindow] WM_SIZE -> client 1149x772
+[hostwindow] WM_SIZE -> client 1152x776
+[hostwindow] WM_SIZE -> client 1155x779
+[hostwindow] WM_SIZE -> client 1156x781
+[hostwindow] WM_SIZE -> client 1161x786
+[hostwindow] WM_SIZE -> client 1164x790
+[hostwindow] WM_SIZE -> client 1168x795
+[hostwindow] WM_SIZE -> client 1171x798
+[hostwindow] WM_SIZE -> client 1174x801
+[hostwindow] WM_SIZE -> client 1179x808
+[hostwindow] WM_SIZE -> client 1185x814
+[hostwindow] WM_SIZE -> client 1194x824
+[hostwindow] WM_SIZE -> client 1198x828
+[hostwindow] WM_SIZE -> client 1201x831
+[hostwindow] WM_SIZE -> client 1212x842
+[hostwindow] WM_SIZE -> client 1222x854
+[hostwindow] WM_SIZE -> client 1239x872
+[hostwindow] WM_SIZE -> client 1249x882
+[hostwindow] WM_SIZE -> client 1259x892
+[hostwindow] WM_SIZE -> client 1283x913
+[hostwindow] WM_SIZE -> client 1303x929
+[hostwindow] WM_SIZE -> client 1334x950
+[hostwindow] WM_SIZE -> client 1348x960
+[hostwindow] WM_SIZE -> client 1362x968
+[hostwindow] WM_SIZE -> client 1390x984
+[hostwindow] WM_SIZE -> client 1411x996
+[hostwindow] WM_SIZE -> client 1439x1011
+[hostwindow] WM_SIZE -> client 1451x1018
+[hostwindow] WM_SIZE -> client 1478x1033
+[hostwindow] WM_SIZE -> client 1498x1045
+[hostwindow] WM_SIZE -> client 1518x1058
+[hostwindow] WM_SIZE -> client 1533x1069
+[hostwindow] WM_SIZE -> client 1551x1081
+[hostwindow] WM_SIZE -> client 1562x1089
+[hostwindow] WM_SIZE -> client 1577x1102
+[hostwindow] WM_SIZE -> client 1586x1110
+[hostwindow] WM_SIZE -> client 1592x1116
+[hostwindow] WM_SIZE -> client 1598x1122
+[hostwindow] WM_SIZE -> client 1608x1133
+[hostwindow] WM_SIZE -> client 1614x1141
+[hostwindow] WM_SIZE -> client 1624x1154
+[hostwindow] WM_SIZE -> client 1630x1160
+[hostwindow] WM_SIZE -> client 1633x1164
+[hostwindow] WM_SIZE -> client 1641x1173
+[hostwindow] WM_SIZE -> client 1645x1175
+[hostwindow] WM_SIZE -> client 1649x1178
+[hostwindow] WM_SIZE -> client 1651x1178
+[hostwindow] WM_SIZE -> client 1653x1179
+[hostwindow] WM_SIZE -> client 1655x1179
+[hostwindow] WM_SIZE -> client 1656x1179
+[hostwindow] WM_SIZE -> client 1657x1179
+[hostwindow] WM_SIZE -> client 1657x1180
+[hostwindow] WM_SIZE -> client 1657x1181
+[hostwindow] WM_SIZE -> client 1657x1182
+[hostwindow] WM_SIZE -> client 1658x1183
+[hostwindow] WM_SIZE -> client 1658x1184
+[hostwindow] WM_SIZE -> client 1658x1185
+[hostwindow] WM_SIZE -> client 1659x1188
+[hostwindow] WM_SIZE -> client 1659x1192
+[hostwindow] WM_SIZE -> client 1660x1195
+[hostwindow] WM_SIZE -> client 1660x1197
+[hostwindow] WM_SIZE -> client 1661x1201
+[hostwindow] WM_SIZE -> client 1662x1207
+[hostwindow] WM_SIZE -> client 1664x1213
+[hostwindow] WM_SIZE -> client 1664x1216
+[hostwindow] WM_SIZE -> client 1666x1222
+[hostwindow] WM_SIZE -> client 1668x1227
+[hostwindow] WM_SIZE -> client 1668x1231
+[hostwindow] WM_SIZE -> client 1670x1237
+[hostwindow] WM_SIZE -> client 1671x1240
+[hostwindow] WM_SIZE -> client 1673x1247
+[hostwindow] WM_SIZE -> client 1675x1253
+[hostwindow] WM_SIZE -> client 1677x1260
+[hostwindow] WM_SIZE -> client 1678x1264
+[hostwindow] WM_SIZE -> client 1679x1268
+[hostwindow] WM_SIZE -> client 1680x1275
+[hostwindow] WM_SIZE -> client 1682x1280
+[hostwindow] WM_SIZE -> client 1683x1285
+[hostwindow] WM_SIZE -> client 1684x1286
+[hostwindow] WM_SIZE -> client 1686x1288
+[hostwindow] WM_SIZE -> client 1687x1288
+[hostwindow] WM_SIZE -> client 1688x1288
+[hostwindow] WM_SIZE -> client 1688x1287
+[hostwindow] WM_SIZE -> client 1689x1287
+[hostwindow] WM_SIZE -> client 1689x1286
+[hostwindow] WM_SIZE -> client 1689x1285
+[hostwindow] WM_SIZE -> client 1690x1285
+[hostwindow] WM_SIZE -> client 1690x1284
+[hostwindow] WM_SIZE -> client 1691x1284
+[hostwindow] WM_SIZE -> client 1691x1285
+[hostwindow] WM_SIZE -> client 1691x1287
+[hostwindow] WM_SIZE -> client 1692x1289
+[hostwindow] WM_SIZE -> client 1692x1292
+[hostwindow] WM_SIZE -> client 1693x1293
+[hostwindow] WM_SIZE -> client 1694x1297
+[hostwindow] WM_SIZE -> client 1695x1299
+[hostwindow] WM_SIZE -> client 1695x1300
+[hostwindow] WM_SIZE -> client 1696x1301
+[hostwindow] WM_SIZE -> client 1697x1303
+[hostwindow] WM_SIZE -> client 1697x1305
+[hostwindow] WM_SIZE -> client 1698x1307
+[hostwindow] WM_SIZE -> client 1698x1308
+[hostwindow] WM_SIZE -> client 1699x1309
+[hostwindow] WM_SIZE -> client 1699x1310
+[hostwindow] WM_SIZE -> client 1699x1311
+[hostwindow] WM_SIZE -> client 1700x1311
+[hostwindow] WM_SIZE -> client 1700x1312
+[hostwindow] WM_SIZE -> client 1700x1341
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1699x1341
+[hostwindow] WM_SIZE -> client 1698x1341
+[hostwindow] WM_SIZE -> client 1697x1341
+[hostwindow] WM_SIZE -> client 1696x1341
+[hostwindow] WM_SIZE -> client 1695x1341
+[hostwindow] WM_SIZE -> client 1694x1341
+[hostwindow] WM_SIZE -> client 1691x1341
+[hostwindow] WM_SIZE -> client 1687x1341
+[hostwindow] WM_SIZE -> client 1685x1341
+[hostwindow] WM_SIZE -> client 1682x1341
+[hostwindow] WM_SIZE -> client 1679x1341
+[hostwindow] WM_SIZE -> client 1677x1341
+[hostwindow] WM_SIZE -> client 1675x1341
+[hostwindow] WM_SIZE -> client 1673x1341
+[hostwindow] WM_SIZE -> client 1672x1341
+[hostwindow] WM_SIZE -> client 1670x1341
+[hostwindow] WM_SIZE -> client 1669x1341
+[hostwindow] WM_SIZE -> client 1668x1341
+[hostwindow] WM_SIZE -> client 1667x1341
+[hostwindow] WM_SIZE -> client 1666x1341
+[hostwindow] WM_SIZE -> client 1665x1341
+[hostwindow] WM_SIZE -> client 1664x1341
+[hostwindow] WM_SIZE -> client 1663x1341
+[hostwindow] WM_SIZE -> client 1662x1341
+[hostwindow] WM_SIZE -> client 1661x1341
+[hostwindow] WM_SIZE -> client 1660x1341
+[hostwindow] WM_SIZE -> client 1659x1341
+[hostwindow] WM_SIZE -> client 1656x1341
+[hostwindow] WM_SIZE -> client 1655x1341
+[hostwindow] WM_SIZE -> client 1654x1341
+[hostwindow] WM_SIZE -> client 1652x1341
+[hostwindow] WM_SIZE -> client 1649x1341
+[hostwindow] WM_SIZE -> client 1648x1341
+[hostwindow] WM_SIZE -> client 1645x1341
+[hostwindow] WM_SIZE -> client 1642x1341
+[hostwindow] WM_SIZE -> client 1638x1341
+[hostwindow] WM_SIZE -> client 1634x1341
+[hostwindow] WM_SIZE -> client 1630x1341
+[hostwindow] WM_SIZE -> client 1624x1341
+[hostwindow] WM_SIZE -> client 1622x1341
+[hostwindow] WM_SIZE -> client 1617x1341
+[hostwindow] WM_SIZE -> client 1605x1341
+[hostwindow] WM_SIZE -> client 1597x1341
+[hostwindow] WM_SIZE -> client 1587x1341
+[hostwindow] WM_SIZE -> client 1577x1341
+[hostwindow] WM_SIZE -> client 1572x1341
+[hostwindow] WM_SIZE -> client 1562x1341
+[hostwindow] WM_SIZE -> client 1552x1341
+[hostwindow] WM_SIZE -> client 1542x1341
+[hostwindow] WM_SIZE -> client 1532x1341
+[hostwindow] WM_SIZE -> client 1527x1341
+[hostwindow] WM_SIZE -> client 1516x1341
+[hostwindow] WM_SIZE -> client 1509x1341
+[hostwindow] WM_SIZE -> client 1499x1341
+[hostwindow] WM_SIZE -> client 1489x1341
+[hostwindow] WM_SIZE -> client 1482x1341
+[hostwindow] WM_SIZE -> client 1468x1341
+[hostwindow] WM_SIZE -> client 1461x1341
+[hostwindow] WM_SIZE -> client 1457x1341
+[hostwindow] WM_SIZE -> client 1441x1341
+[hostwindow] WM_SIZE -> client 1435x1341
+[hostwindow] WM_SIZE -> client 1430x1341
+[hostwindow] WM_SIZE -> client 1413x1341
+[hostwindow] WM_SIZE -> client 1403x1341
+[hostwindow] WM_SIZE -> client 1394x1341
+[hostwindow] WM_SIZE -> client 1386x1341
+[hostwindow] WM_SIZE -> client 1376x1341
+[hostwindow] WM_SIZE -> client 1368x1341
+[hostwindow] WM_SIZE -> client 1361x1341
+[hostwindow] WM_SIZE -> client 1351x1341
+[hostwindow] WM_SIZE -> client 1347x1341
+[hostwindow] WM_SIZE -> client 1341x1341
+[hostwindow] WM_SIZE -> client 1334x1341
+[hostwindow] WM_SIZE -> client 1324x1341
+[hostwindow] WM_SIZE -> client 1318x1341
+[hostwindow] WM_SIZE -> client 1310x1341
+[hostwindow] WM_SIZE -> client 1306x1341
+[hostwindow] WM_SIZE -> client 1300x1341
+[hostwindow] WM_SIZE -> client 1288x1341
+[hostwindow] WM_SIZE -> client 1279x1341
+[hostwindow] WM_SIZE -> client 1272x1341
+[hostwindow] WM_SIZE -> client 1260x1341
+[hostwindow] WM_SIZE -> client 1253x1341
+[hostwindow] WM_SIZE -> client 1242x1341
+[hostwindow] WM_SIZE -> client 1233x1341
+[hostwindow] WM_SIZE -> client 1226x1341
+[hostwindow] WM_SIZE -> client 1222x1341
+[hostwindow] WM_SIZE -> client 1218x1341
+[hostwindow] WM_SIZE -> client 1211x1341
+[hostwindow] WM_SIZE -> client 1209x1341
+[hostwindow] WM_SIZE -> client 1205x1341
+[hostwindow] WM_SIZE -> client 1200x1341
+[hostwindow] WM_SIZE -> client 1195x1341
+[hostwindow] WM_SIZE -> client 1192x1341
+[hostwindow] WM_SIZE -> client 1186x1341
+[hostwindow] WM_SIZE -> client 1179x1341
+[hostwindow] WM_SIZE -> client 1174x1341
+[hostwindow] WM_SIZE -> client 1168x1341
+[hostwindow] WM_SIZE -> client 1165x1341
+[hostwindow] WM_SIZE -> client 1160x1341
+[hostwindow] WM_SIZE -> client 1157x1341
+[hostwindow] WM_SIZE -> client 1152x1341
+[hostwindow] WM_SIZE -> client 1149x1341
+[hostwindow] WM_SIZE -> client 1147x1341
+[hostwindow] WM_SIZE -> client 1144x1341
+[hostwindow] WM_SIZE -> client 1142x1341
+[hostwindow] WM_SIZE -> client 1140x1341
+[hostwindow] WM_SIZE -> client 1138x1341
+[hostwindow] WM_SIZE -> client 1137x1341
+[vinput] install commit=0 GetCursorPos=6E7403F0 SetCursorPos=6E740438 ClipCursor=6E740480 GetAsyncKeyState=6E7404C8 GetKeyState=6E740510
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6E7403F0 SetCursorPos=6E740438 ClipCursor=6E740480 GetAsyncKeyState=6E7404C8 GetKeyState=6E740510
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\gxs\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[probe] gdi install commit=0
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] preloaded settings: Fill=1 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 982x753 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY2 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.25
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\gxs\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1113x1333
+[hostwindow] WM_SIZE -> client 1114x1333
+[hostwindow] WM_SIZE -> client 1115x1333
+[hostwindow] WM_SIZE -> client 1116x1333
+[hostwindow] WM_SIZE -> client 1118x1333
+[hostwindow] WM_SIZE -> client 1120x1333
+[hostwindow] WM_SIZE -> client 1124x1333
+[hostwindow] WM_SIZE -> client 1127x1333
+[hostwindow] WM_SIZE -> client 1130x1333
+[hostwindow] WM_SIZE -> client 1137x1333
+[hostwindow] WM_SIZE -> client 1140x1333
+[hostwindow] WM_SIZE -> client 1146x1333
+[hostwindow] WM_SIZE -> client 1152x1333
+[hostwindow] WM_SIZE -> client 1159x1333
+[hostwindow] WM_SIZE -> client 1162x1333
+[hostwindow] WM_SIZE -> client 1169x1333
+[hostwindow] WM_SIZE -> client 1176x1333
+[hostwindow] WM_SIZE -> client 1183x1333
+[hostwindow] WM_SIZE -> client 1189x1333
+[hostwindow] WM_SIZE -> client 1192x1333
+[hostwindow] WM_SIZE -> client 1202x1333
+[hostwindow] WM_SIZE -> client 1212x1333
+[hostwindow] WM_SIZE -> client 1219x1333
+[hostwindow] WM_SIZE -> client 1228x1333
+[hostwindow] WM_SIZE -> client 1235x1333
+[hostwindow] WM_SIZE -> client 1245x1333
+[hostwindow] WM_SIZE -> client 1250x1333
+[hostwindow] WM_SIZE -> client 1255x1333
+[hostwindow] WM_SIZE -> client 1260x1333
+[hostwindow] WM_SIZE -> client 1268x1333
+[hostwindow] WM_SIZE -> client 1271x1333
+[hostwindow] WM_SIZE -> client 1274x1333
+[hostwindow] WM_SIZE -> client 1281x1333
+[hostwindow] WM_SIZE -> client 1287x1333
+[hostwindow] WM_SIZE -> client 1295x1333
+[hostwindow] WM_SIZE -> client 1301x1333
+[hostwindow] WM_SIZE -> client 1313x1333
+[hostwindow] WM_SIZE -> client 1321x1333
+[hostwindow] WM_SIZE -> client 1334x1333
+[hostwindow] WM_SIZE -> client 1349x1333
+[hostwindow] WM_SIZE -> client 1354x1333
+[hostwindow] WM_SIZE -> client 1373x1333
+[hostwindow] WM_SIZE -> client 1386x1333
+[hostwindow] WM_SIZE -> client 1398x1333
+[hostwindow] WM_SIZE -> client 1406x1333
+[hostwindow] WM_SIZE -> client 1414x1333
+[hostwindow] WM_SIZE -> client 1426x1333
+[hostwindow] WM_SIZE -> client 1438x1333
+[hostwindow] WM_SIZE -> client 1444x1333
+[hostwindow] WM_SIZE -> client 1451x1333
+[hostwindow] WM_SIZE -> client 1457x1333
+[hostwindow] WM_SIZE -> client 1470x1333
+[hostwindow] WM_SIZE -> client 1480x1333
+[hostwindow] WM_SIZE -> client 1489x1333
+[hostwindow] WM_SIZE -> client 1500x1333
+[hostwindow] WM_SIZE -> client 1505x1333
+[hostwindow] WM_SIZE -> client 1516x1333
+[hostwindow] WM_SIZE -> client 1530x1333
+[hostwindow] WM_SIZE -> client 1536x1333
+[hostwindow] WM_SIZE -> client 1547x1333
+[hostwindow] WM_SIZE -> client 1552x1333
+[hostwindow] WM_SIZE -> client 1562x1333
+[hostwindow] WM_SIZE -> client 1570x1333
+[hostwindow] WM_SIZE -> client 1577x1333
+[hostwindow] WM_SIZE -> client 1581x1333
+[hostwindow] WM_SIZE -> client 1583x1333
+[hostwindow] WM_SIZE -> client 1586x1333
+[hostwindow] WM_SIZE -> client 1587x1333
+[hostwindow] WM_SIZE -> client 1586x1333
+[hostwindow] WM_SIZE -> client 1585x1333
+[hostwindow] WM_SIZE -> client 1584x1333
+[hostwindow] WM_SIZE -> client 1583x1333
+[hostwindow] WM_SIZE -> client 1582x1333
+[hostwindow] WM_SIZE -> client 1579x1333
+[hostwindow] WM_SIZE -> client 1577x1333
+[hostwindow] WM_SIZE -> client 1575x1333
+[hostwindow] WM_SIZE -> client 1572x1333
+[hostwindow] WM_SIZE -> client 1568x1333
+[hostwindow] WM_SIZE -> client 1565x1333
+[hostwindow] WM_SIZE -> client 1560x1333
+[hostwindow] WM_SIZE -> client 1556x1333
+[hostwindow] WM_SIZE -> client 1549x1333
+[hostwindow] WM_SIZE -> client 1544x1333
+[hostwindow] WM_SIZE -> client 1540x1333
+[hostwindow] WM_SIZE -> client 1536x1333
+[hostwindow] WM_SIZE -> client 1529x1333
+[hostwindow] WM_SIZE -> client 1522x1333
+[hostwindow] WM_SIZE -> client 1516x1333
+[hostwindow] WM_SIZE -> client 1513x1333
+[hostwindow] WM_SIZE -> client 1506x1333
+[hostwindow] WM_SIZE -> client 1500x1333
+[hostwindow] WM_SIZE -> client 1495x1333
+[hostwindow] WM_SIZE -> client 1488x1333
+[hostwindow] WM_SIZE -> client 1482x1333
+[hostwindow] WM_SIZE -> client 1475x1333
+[hostwindow] WM_SIZE -> client 1470x1333
+[hostwindow] WM_SIZE -> client 1462x1333
+[hostwindow] WM_SIZE -> client 1452x1333
+[hostwindow] WM_SIZE -> client 1444x1333
+[hostwindow] WM_SIZE -> client 1435x1333
+[hostwindow] WM_SIZE -> client 1425x1333
+[hostwindow] WM_SIZE -> client 1413x1333
+[hostwindow] WM_SIZE -> client 1402x1333
+[hostwindow] WM_SIZE -> client 1397x1333
+[hostwindow] WM_SIZE -> client 1387x1333
+[hostwindow] WM_SIZE -> client 1383x1333
+[hostwindow] WM_SIZE -> client 1378x1333
+[hostwindow] WM_SIZE -> client 1371x1333
+[hostwindow] WM_SIZE -> client 1367x1333
+[hostwindow] WM_SIZE -> client 1362x1333
+[hostwindow] WM_SIZE -> client 1358x1333
+[hostwindow] WM_SIZE -> client 1352x1333
+[hostwindow] WM_SIZE -> client 1346x1333
+[hostwindow] WM_SIZE -> client 1343x1333
+[hostwindow] WM_SIZE -> client 1338x1333
+[hostwindow] WM_SIZE -> client 1333x1333
+[hostwindow] WM_SIZE -> client 1331x1333
+[hostwindow] WM_SIZE -> client 1325x1333
+[hostwindow] WM_SIZE -> client 1321x1333
+[hostwindow] WM_SIZE -> client 1317x1333
+[hostwindow] WM_SIZE -> client 1310x1333
+[hostwindow] WM_SIZE -> client 1305x1333
+[hostwindow] WM_SIZE -> client 1297x1333
+[hostwindow] WM_SIZE -> client 1294x1333
+[hostwindow] WM_SIZE -> client 1288x1333
+[hostwindow] WM_SIZE -> client 1282x1333
+[hostwindow] WM_SIZE -> client 1277x1333
+[hostwindow] WM_SIZE -> client 1272x1333
+[hostwindow] WM_SIZE -> client 1266x1333
+[hostwindow] WM_SIZE -> client 1262x1333
+[hostwindow] WM_SIZE -> client 1256x1333
+[hostwindow] WM_SIZE -> client 1251x1333
+[hostwindow] WM_SIZE -> client 1246x1333
+[hostwindow] WM_SIZE -> client 1244x1333
+[hostwindow] WM_SIZE -> client 1237x1333
+[hostwindow] WM_SIZE -> client 1235x1333
+[hostwindow] WM_SIZE -> client 1233x1333
+[hostwindow] WM_SIZE -> client 1232x1333
+[hostwindow] WM_SIZE -> client 1231x1333
+[hostwindow] WM_SIZE -> client 1230x1333
+[hostwindow] WM_SIZE -> client 1228x1333
+[hostwindow] WM_SIZE -> client 1225x1333
+[hostwindow] WM_SIZE -> client 1222x1333
+[hostwindow] WM_SIZE -> client 1220x1333
+[hostwindow] WM_SIZE -> client 1217x1333
+[hostwindow] WM_SIZE -> client 1214x1333
+[hostwindow] WM_SIZE -> client 1212x1333
+[hostwindow] WM_SIZE -> client 1210x1333
+[hostwindow] WM_SIZE -> client 1208x1333
+[hostwindow] WM_SIZE -> client 1206x1333
+[hostwindow] WM_SIZE -> client 1204x1333
+[hostwindow] WM_SIZE -> client 1202x1333
+[hostwindow] WM_SIZE -> client 1200x1333
+[hostwindow] WM_SIZE -> client 1199x1333
+[hostwindow] WM_SIZE -> client 1198x1333
+[hostwindow] WM_SIZE -> client 1197x1333
+[hostwindow] WM_SIZE -> client 1196x1333
+[hostwindow] WM_SIZE -> client 1195x1333
+[hostwindow] WM_SIZE -> client 1194x1333
+[hostwindow] WM_SIZE -> client 1192x1333
+[hostwindow] WM_SIZE -> client 1191x1333
+[hostwindow] WM_SIZE -> client 1190x1333
+[hostwindow] WM_SIZE -> client 1189x1333
+[hostwindow] WM_SIZE -> client 1188x1333
+[hostwindow] WM_SIZE -> client 1187x1333
+[hostwindow] WM_SIZE -> client 1186x1333
+[hostwindow] WM_SIZE -> client 1185x1333
+[hostwindow] WM_SIZE -> client 1184x1333
+[hostwindow] WM_SIZE -> client 1183x1333
+[hostwindow] WM_SIZE -> client 1182x1333
+[hostwindow] WM_SIZE -> client 1181x1333
+[hostwindow] WM_SIZE -> client 1180x1333
+[hostwindow] WM_SIZE -> client 1179x1333
+[hostwindow] WM_SIZE -> client 1178x1333
+[hostwindow] WM_SIZE -> client 1177x1333
+[hostwindow] WM_SIZE -> client 1176x1333
+[hostwindow] WM_SIZE -> client 1175x1333
+[hostwindow] WM_SIZE -> client 1174x1333
+[hostwindow] WM_SIZE -> client 1173x1333
+[hostwindow] WM_SIZE -> client 1172x1333
+[hostwindow] WM_SIZE -> client 1171x1333
+[hostwindow] WM_SIZE -> client 1169x1333
+[hostwindow] WM_SIZE -> client 1166x1333
+[hostwindow] WM_SIZE -> client 1165x1333
+[hostwindow] WM_SIZE -> client 1164x1333
+[hostwindow] WM_SIZE -> client 1163x1333
+[hostwindow] WM_SIZE -> client 1160x1333
+[hostwindow] WM_SIZE -> client 1159x1333
+[hostwindow] WM_SIZE -> client 1157x1333
+[hostwindow] WM_SIZE -> client 1155x1333
+[hostwindow] WM_SIZE -> client 1154x1333
+[hostwindow] WM_SIZE -> client 1153x1333
+[hostwindow] WM_SIZE -> client 1151x1333
+[hostwindow] WM_SIZE -> client 1150x1333
+[hostwindow] WM_SIZE -> client 1149x1333
+[hostwindow] WM_SIZE -> client 1148x1333
+[hostwindow] WM_SIZE -> client 1147x1333
+[hostwindow] WM_SIZE -> client 1146x1333
+[hostwindow] WM_SIZE -> client 1145x1333
+[hostwindow] WM_SIZE -> client 1144x1333
+[hostwindow] WM_SIZE -> client 1143x1333
+[hostwindow] WM_SIZE -> client 1142x1333
+[hostwindow] WM_SIZE -> client 1141x1333
+[hostwindow] WM_SIZE -> client 1139x1333
+[hostwindow] WM_SIZE -> client 1138x1333
+[hostwindow] WM_SIZE -> client 1137x1333
+[hostwindow] WM_SIZE -> client 1136x1333
+[hostwindow] WM_SIZE -> client 1135x1333
+[hostwindow] WM_SIZE -> client 1134x1333
+[hostwindow] WM_SIZE -> client 1133x1333
+[hostwindow] WM_SIZE -> client 1132x1333
+[hostwindow] WM_SIZE -> client 1131x1333
+[hostwindow] WM_SIZE -> client 1130x1333
+[hostwindow] WM_SIZE -> client 1129x1333
+[hostwindow] WM_SIZE -> client 1128x1333
+[hostwindow] WM_SIZE -> client 1127x1333
+[hostwindow] WM_SIZE -> client 1126x1333
+[hostwindow] WM_SIZE -> client 1125x1333
+[hostwindow] WM_SIZE -> client 1124x1333
+[hostwindow] WM_SIZE -> client 1123x1333
+[hostwindow] WM_SIZE -> client 1122x1333
+[hostwindow] WM_SIZE -> client 1121x1333
+[hostwindow] WM_SIZE -> client 1120x1333
+[hostwindow] WM_SIZE -> client 1119x1333
+[hostwindow] WM_SIZE -> client 1118x1333
+[hostwindow] WM_SIZE -> client 1117x1333
+[hostwindow] WM_SIZE -> client 1116x1333
+[hostwindow] WM_SIZE -> client 1115x1333
+[hostwindow] WM_SIZE -> client 1114x1333
+[hostwindow] WM_SIZE -> client 1113x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1111x1333
+[hostwindow] WM_SIZE -> client 1110x1333
+[hostwindow] WM_SIZE -> client 1109x1333
+[hostwindow] WM_SIZE -> client 1108x1333
+[hostwindow] WM_SIZE -> client 1107x1333
+[hostwindow] WM_SIZE -> client 1106x1333
+[hostwindow] WM_SIZE -> client 1105x1333
+[hostwindow] WM_SIZE -> client 1104x1333
+[hostwindow] WM_SIZE -> client 1103x1333
+[hostwindow] WM_SIZE -> client 1102x1333
+[hostwindow] WM_SIZE -> client 1101x1333
+[hostwindow] WM_SIZE -> client 1100x1333
+[hostwindow] WM_SIZE -> client 1099x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 1111x1333
+[hostwindow] WM_SIZE -> client 1110x1333
+[hostwindow] WM_SIZE -> client 1108x1333
+[hostwindow] WM_SIZE -> client 1106x1333
+[hostwindow] WM_SIZE -> client 1103x1333
+[hostwindow] WM_SIZE -> client 1102x1333
+[hostwindow] WM_SIZE -> client 1099x1333
+[hostwindow] WM_SIZE -> client 1097x1333
+[hostwindow] WM_SIZE -> client 1096x1333
+[hostwindow] WM_SIZE -> client 1094x1333
+[hostwindow] WM_SIZE -> client 1093x1333
+[hostwindow] WM_SIZE -> client 1091x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 0x0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[hostwindow] WM_SIZE -> client 728x1333
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DE402D0 SetCursorPos=6DE40318 ClipCursor=6DE40360 GetAsyncKeyState=6DE403A8 GetKeyState=6DE403F0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x1333
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 2560x1351
+[hostwindow] WM_SIZE -> client 1112x1333
+[hostwindow] WM_SIZE -> client 0x0
+[audiocap] render device up (WASAPI shared, event-driven)
+[vinput] install commit=0 GetCursorPos=6DC50480 SetCursorPos=6DC504C8 ClipCursor=6DC50510 GetAsyncKeyState=6DC50558 GetKeyState=6DC505A0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[probe] gl/dwm install commit=0
+[vinput] install commit=0 GetCursorPos=6DC50480 SetCursorPos=6DC504C8 ClipCursor=6DC50510 GetAsyncKeyState=6DC50558 GetKeyState=6DC505A0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 1558x1006
+[hostwindow] WM_DPICHANGED -> scale 1.75
+[vinput] install commit=0 GetCursorPos=6DC50480 SetCursorPos=6DC504C8 ClipCursor=6DC50510 GetAsyncKeyState=6DC50558 GetKeyState=6DC505A0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[audiocap] render device up (WASAPI shared, event-driven)
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[vinput] input mode VIRTUAL
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[probe] gdi install commit=0
+[audiocap] capture ready via dsound-headless API (no hooks)
+[hostwindow] preloaded settings: Fill=0 DpiAware=1
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[audiocap] render device up (WASAPI shared, event-driven)
+[hostwindow] WM_SIZE -> client 982x753
+[hostwindow] WM_SIZE -> client 882x673
+[canvas] ddraw.ini not readable at C:\Diablo2\ProjectD2\ddraw.ini
+[canvas] canvas 1068x600 from default; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[hostwindow] WM_SIZE -> client 1112x717
+[probe] gl/dwm install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[probe] gdi install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[probe] gdi install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[probe] gdi install commit=0
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[hostwindow] topmost reclaimed
+[probe] gdi install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[hostwindow] topmost reclaimed
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[probe] gdi install commit=0
+[audiocap] dsound.dll has no capture ABI (stock DirectSound?) -- capture unavailable
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[probe] gdi install commit=0
+[hostwindow] render thread is per-monitor DPI aware (v2)
+[probe] gl/dwm install commit=0
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] monitor \\.\DISPLAY3 physical 2560x1440, this thread sees 2560x1440 at 0,0 (primary)
+[hostwindow] WM_SIZE -> client 2560x1440 (fill mode ON)
+[hostwindow] fill -> client 2560x1440 (want 2560x1440), caption=gone, dpi scale 1.00
+[canvas] canvas 1068x600 from ddraw.ini; extension dir C:\Diablo2\ProjectD2\d2dbg_ext
+[hostwindow] topmost reclaimed
+[hostwindow] WM_SIZE -> client 984x761 (fill mode ON)
+[hostwindow] restored windowed 1000x800 at 182,182
+[hostwindow] WM_SIZE -> client 1108x761
+[hostwindow] WM_SIZE -> client 1102x744
+[hostwindow] WM_SIZE -> client 1664x1144
+[hostwindow] WM_DPICHANGED -> scale 1.50
+[hostwindow] WM_SIZE -> client 1665x1144
+[hostwindow] WM_SIZE -> client 1667x1144
+[hostwindow] WM_SIZE -> client 1669x1144
+[hostwindow] WM_SIZE -> client 1671x1144
+[hostwindow] WM_SIZE -> client 1676x1144
+[hostwindow] WM_SIZE -> client 1682x1144
+[hostwindow] WM_SIZE -> client 1686x1144
+[hostwindow] WM_SIZE -> client 1694x1144
+[hostwindow] WM_SIZE -> client 1700x1144
+[hostwindow] WM_SIZE -> client 1703x1144
+[hostwindow] WM_SIZE -> client 1709x1144
+[hostwindow] WM_SIZE -> client 1712x1144
+[hostwindow] WM_SIZE -> client 1715x1144
+[hostwindow] WM_SIZE -> client 1718x1144
+[hostwindow] WM_SIZE -> client 1722x1144
+[hostwindow] WM_SIZE -> client 1731x1144
+[hostwindow] WM_SIZE -> client 1737x1144
+[hostwindow] WM_SIZE -> client 1748x1144
+[hostwindow] WM_SIZE -> client 1755x1144
+[hostwindow] WM_SIZE -> client 1760x1144
+[hostwindow] WM_SIZE -> client 1763x1144
+[hostwindow] WM_SIZE -> client 1766x1144
+[hostwindow] WM_SIZE -> client 1769x1144
+[hostwindow] WM_SIZE -> client 1770x1144
+[hostwindow] WM_SIZE -> client 1771x1144
+[hostwindow] WM_SIZE -> client 1773x1144
+[hostwindow] WM_SIZE -> client 1771x1144
+[hostwindow] WM_SIZE -> client 1769x1144
+[hostwindow] WM_SIZE -> client 1767x1144
+[hostwindow] WM_SIZE -> client 1766x1144
+[hostwindow] WM_SIZE -> client 1763x1144
+[hostwindow] WM_SIZE -> client 1761x1144
+[hostwindow] WM_SIZE -> client 1757x1144
+[hostwindow] WM_SIZE -> client 1755x1144
+[hostwindow] WM_SIZE -> client 1754x1144
+[hostwindow] WM_SIZE -> client 1750x1144
+[hostwindow] WM_SIZE -> client 1745x1144
+[hostwindow] WM_SIZE -> client 1738x1144
+[hostwindow] WM_SIZE -> client 1731x1144
+[hostwindow] WM_SIZE -> client 1721x1144
+[hostwindow] WM_SIZE -> client 1712x1144
+[hostwindow] WM_SIZE -> client 1702x1144
+[hostwindow] WM_SIZE -> client 1684x1144
+[hostwindow] WM_SIZE -> client 1606x1144
+[hostwindow] WM_SIZE -> client 1539x1144
+[hostwindow] WM_SIZE -> client 1513x1144
+[hostwindow] WM_SIZE -> client 1474x1144
+[hostwindow] WM_SIZE -> client 1434x1144
+[hostwindow] WM_SIZE -> client 1423x1144
+[hostwindow] WM_SIZE -> client 1422x1144
+[hostwindow] WM_SIZE -> client 1424x1144
+[hostwindow] WM_SIZE -> client 1425x1144
+[hostwindow] WM_SIZE -> client 1426x1144
+[hostwindow] WM_SIZE -> client 1427x1144
+[hostwindow] WM_SIZE -> client 1428x1144
+[hostwindow] WM_SIZE -> client 1429x1144
+[hostwindow] WM_SIZE -> client 1430x1144
+[hostwindow] WM_SIZE -> client 1432x1144
+[hostwindow] WM_SIZE -> client 1433x1144
+[hostwindow] WM_SIZE -> client 1434x1144
+[hostwindow] WM_SIZE -> client 1435x1144
+[hostwindow] WM_SIZE -> client 1437x1144
+[hostwindow] WM_SIZE -> client 1439x1144
+[hostwindow] WM_SIZE -> client 1440x1144
+[hostwindow] WM_SIZE -> client 1441x1144
+[hostwindow] WM_SIZE -> client 1443x1144
+[hostwindow] WM_SIZE -> client 1444x1144
+[hostwindow] WM_SIZE -> client 1445x1144
+[hostwindow] WM_SIZE -> client 1447x1144
+[hostwindow] WM_SIZE -> client 1448x1144
+[hostwindow] WM_SIZE -> client 1449x1144
+[hostwindow] WM_SIZE -> client 1450x1144
+[hostwindow] WM_SIZE -> client 1451x1144
+[hostwindow] WM_SIZE -> client 1452x1144
+[hostwindow] WM_SIZE -> client 3840x2054
+[hostwindow] WM_SIZE -> client 1452x1144
+[hostwindow] WM_SIZE -> client 967x761
+[hostwindow] WM_DPICHANGED -> scale 1.00
+[hostwindow] WM_SIZE -> client 1116x761
+[hostwindow] WM_SIZE -> client 1676x1144
+[hostwindow] WM_DPICHANGED -> scale 1.50
+[hostwindow] WM_SIZE -> client 1675x1144
+[hostwindow] WM_SIZE -> client 1674x1144
+[hostwindow] WM_SIZE -> client 1672x1144
+[hostwindow] WM_SIZE -> client 1654x1144
+[hostwindow] WM_SIZE -> client 1640x1144
+[hostwindow] WM_SIZE -> client 1635x1144
+[hostwindow] WM_SIZE -> client 1617x1144
+[hostwindow] WM_SIZE -> client 1605x1144
+[hostwindow] WM_SIZE -> client 1598x1144
+[hostwindow] WM_SIZE -> client 1586x1144
+[hostwindow] WM_SIZE -> client 1579x1144
+[hostwindow] WM_SIZE -> client 1574x1144
+[hostwindow] WM_SIZE -> client 1572x1144
+[hostwindow] WM_SIZE -> client 1571x1144
+[hostwindow] WM_SIZE -> client 1564x1144
+[hostwindow] WM_SIZE -> client 1545x1144
+[hostwindow] WM_SIZE -> client 1538x1144
+[hostwindow] WM_SIZE -> client 1531x1144
+[hostwindow] WM_SIZE -> client 1530x1144
+[hostwindow] WM_SIZE -> client 1528x1144
+[hostwindow] WM_SIZE -> client 1524x1144
+[hostwindow] WM_SIZE -> client 1523x1144
+[hostwindow] WM_SIZE -> client 1520x1144
+[hostwindow] WM_SIZE -> client 1518x1144
+[hostwindow] WM_SIZE -> client 1517x1144
+[hostwindow] WM_SIZE -> client 1515x1144
+[hostwindow] WM_SIZE -> client 1513x1144
+[hostwindow] WM_SIZE -> client 1512x1144
+[hostwindow] WM_SIZE -> client 1510x1144
+[hostwindow] WM_SIZE -> client 1507x1144
+[hostwindow] WM_SIZE -> client 1503x1144
+[hostwindow] WM_SIZE -> client 1494x1144
+[hostwindow] WM_SIZE -> client 1487x1144
+[hostwindow] WM_SIZE -> client 1483x1144
+[hostwindow] WM_SIZE -> client 1478x1144
+[hostwindow] WM_SIZE -> client 1475x1144
+[hostwindow] WM_SIZE -> client 1471x1144
+[hostwindow] WM_SIZE -> client 1465x1144
+[hostwindow] WM_SIZE -> client 1462x1144
+[hostwindow] WM_SIZE -> client 1461x1144
+[hostwindow] WM_SIZE -> client 1460x1144
+[hostwindow] WM_SIZE -> client 1459x1144
+[hostwindow] WM_SIZE -> client 1456x1144
+[hostwindow] WM_SIZE -> client 1455x1144
+[hostwindow] WM_SIZE -> client 1454x1144
+[hostwindow] WM_SIZE -> client 1453x1144
+[hostwindow] WM_SIZE -> client 1452x1144
+[hostwindow] WM_SIZE -> client 1451x1144
+[hostwindow] WM_SIZE -> client 1448x1144
+[hostwindow] WM_SIZE -> client 1447x1144
+[hostwindow] WM_SIZE -> client 1443x1144
+[hostwindow] WM_SIZE -> client 1442x1144
+[hostwindow] WM_SIZE -> client 1440x1144
+[hostwindow] WM_SIZE -> client 1439x1144
+[hostwindow] WM_SIZE -> client 1437x1144
+[hostwindow] WM_SIZE -> client 1436x1144
+[hostwindow] WM_SIZE -> client 1435x1144
+[hostwindow] WM_SIZE -> client 1434x1144
+[hostwindow] WM_SIZE -> client 1433x1144
+[hostwindow] WM_SIZE -> client 1432x1144
+[hostwindow] WM_SIZE -> client 1430x1144
+[hostwindow] WM_SIZE -> client 1429x1144
+[hostwindow] WM_SIZE -> client 1428x1144
+[hostwindow] WM_SIZE -> client 1427x1144
+[hostwindow] WM_SIZE -> client 1415x1144
+[hostwindow] WM_SIZE -> client 1399x1144
+[hostwindow] WM_SIZE -> client 1383x1144
+[hostwindow] WM_SIZE -> client 1362x1144
+[hostwindow] WM_SIZE -> client 1316x1144
+[hostwindow] WM_SIZE -> client 1297x1144
+[hostwindow] WM_SIZE -> client 1278x1144
+[hostwindow] WM_SIZE -> client 1275x1144
+[hostwindow] WM_SIZE -> client 1266x1144
+[hostwindow] WM_SIZE -> client 1261x1144
+[hostwindow] WM_SIZE -> client 1254x1144
+[hostwindow] WM_SIZE -> client 1240x1144
+[hostwindow] WM_SIZE -> client 1232x1144
+[hostwindow] WM_SIZE -> client 1223x1144
+[hostwindow] WM_SIZE -> client 1218x1144
+[hostwindow] WM_SIZE -> client 1217x1144
+[hostwindow] WM_SIZE -> client 1216x1144
+[hostwindow] WM_SIZE -> client 1214x1144
+[hostwindow] WM_SIZE -> client 1211x1144
+[hostwindow] WM_SIZE -> client 1209x1144
+[hostwindow] WM_SIZE -> client 1205x1144
+[hostwindow] WM_SIZE -> client 1202x1144
+[hostwindow] WM_SIZE -> client 1197x1144
+[hostwindow] WM_SIZE -> client 1192x1144
+[hostwindow] WM_SIZE -> client 1187x1144
+[hostwindow] WM_SIZE -> client 1184x1144
+[hostwindow] WM_SIZE -> client 1180x1144
+[hostwindow] WM_SIZE -> client 1178x1144
+[hostwindow] WM_SIZE -> client 1177x1144
+[hostwindow] WM_SIZE -> client 1175x1144
+[hostwindow] WM_SIZE -> client 1174x1144
+[hostwindow] WM_SIZE -> client 1173x1144
+[hostwindow] WM_SIZE -> client 1171x1144
+[hostwindow] WM_SIZE -> client 1163x1144
+[hostwindow] WM_SIZE -> client 1160x1144
+[hostwindow] WM_SIZE -> client 1151x1144
+[hostwindow] WM_SIZE -> client 1147x1144
+[hostwindow] WM_SIZE -> client 1141x1144
+[hostwindow] WM_SIZE -> client 1130x1144
+[hostwindow] WM_SIZE -> client 1122x1144
+[hostwindow] WM_SIZE -> client 1110x1144
+[hostwindow] WM_SIZE -> client 1106x1144
+[hostwindow] WM_SIZE -> client 1104x1144
+[hostwindow] WM_SIZE -> client 1116x1144
+[hostwindow] WM_SIZE -> client 1115x1144
+[hostwindow] WM_SIZE -> client 1114x1144
+[hostwindow] WM_SIZE -> client 1113x1144
+[hostwindow] WM_SIZE -> client 1109x1144
+[hostwindow] WM_SIZE -> client 1108x1144
+[hostwindow] WM_SIZE -> client 1107x1144
+[hostwindow] WM_SIZE -> client 1105x1144
+[hostwindow] WM_SIZE -> client 1104x1144
+[hostwindow] WM_SIZE -> client 1102x1144
+[hostwindow] WM_SIZE -> client 1101x1144
+[hostwindow] WM_SIZE -> client 1098x1144
+[hostwindow] WM_SIZE -> client 1097x1144
+[hostwindow] WM_SIZE -> client 1096x1144
+[hostwindow] WM_SIZE -> client 1095x1144
+[hostwindow] WM_SIZE -> client 1096x1144
+[hostwindow] WM_SIZE -> client 1097x1144
+[hostwindow] WM_SIZE -> client 1100x1144
+[hostwindow] WM_SIZE -> client 1105x1144
+[hostwindow] WM_SIZE -> client 1110x1144
+[hostwindow] WM_SIZE -> client 1111x1144
+[hostwindow] WM_SIZE -> client 1112x1144
+[hostwindow] WM_SIZE -> client 1114x1144
+[hostwindow] WM_SIZE -> client 1116x1144
+[hostwindow] WM_SIZE -> client 1118x1144
+[hostwindow] WM_SIZE -> client 1116x1144
+[hostwindow] WM_SIZE -> client 1115x1144
+[hostwindow] WM_SIZE -> client 1114x1144
+[hostwindow] WM_SIZE -> client 1113x1144
+[hostwindow] WM_SIZE -> client 1112x1144
+[hostwindow] WM_SIZE -> client 1110x1144
+[hostwindow] WM_SIZE -> client 1109x1144
+[hostwindow] WM_SIZE -> client 1108x1144
+[hostwindow] WM_SIZE -> client 1107x1144
+[hostwindow] WM_SIZE -> client 1105x1144
+[hostwindow] WM_SIZE -> client 1116x1144
+[hostwindow] WM_SIZE -> client 1116x1143
+[hostwindow] WM_SIZE -> client 1116x1142
+[hostwindow] WM_SIZE -> client 1116x1141
+[hostwindow] WM_SIZE -> client 1116x1137
+[hostwindow] WM_SIZE -> client 1116x1135
+[hostwindow] WM_SIZE -> client 1116x1133
+[hostwindow] WM_SIZE -> client 1116x1130
+[hostwindow] WM_SIZE -> client 1116x1125
+[hostwindow] WM_SIZE -> client 1116x1118
+[hostwindow] WM_SIZE -> client 1116x1110
+[hostwindow] WM_SIZE -> client 1116x1103
+[hostwindow] WM_SIZE -> client 1116x1095
+[hostwindow] WM_SIZE -> client 1116x1086
+[hostwindow] WM_SIZE -> client 1116x1081
+[hostwindow] WM_SIZE -> client 1116x1076
+[hostwindow] WM_SIZE -> client 1116x1071
+[hostwindow] WM_SIZE -> client 1116x1066
+[hostwindow] WM_SIZE -> client 1116x1059
+[hostwindow] WM_SIZE -> client 1116x1049
+[hostwindow] WM_SIZE -> client 1116x1040
+[hostwindow] WM_SIZE -> client 1116x1026
+[hostwindow] WM_SIZE -> client 1116x1007
+[hostwindow] WM_SIZE -> client 1116x995
+[hostwindow] WM_SIZE -> client 1116x977
+[hostwindow] WM_SIZE -> client 1116x967
+[hostwindow] WM_SIZE -> client 1116x953
+[hostwindow] WM_SIZE -> client 1116x930
+[hostwindow] WM_SIZE -> client 1116x926
+[hostwindow] WM_SIZE -> client 1116x921
+[hostwindow] WM_SIZE -> client 1116x910
+[hostwindow] WM_SIZE -> client 1116x895
+[hostwindow] WM_SIZE -> client 1116x867
+[hostwindow] WM_SIZE -> client 1116x857
+[hostwindow] WM_SIZE -> client 1116x838
+[hostwindow] WM_SIZE -> client 1116x823
+[hostwindow] WM_SIZE -> client 1116x813
+[hostwindow] WM_SIZE -> client 1116x788
+[hostwindow] WM_SIZE -> client 1116x774
+[hostwindow] WM_SIZE -> client 1116x758
+[hostwindow] WM_SIZE -> client 1116x743
+[hostwindow] WM_SIZE -> client 1116x731
+[hostwindow] WM_SIZE -> client 1116x720
+[hostwindow] WM_SIZE -> client 1116x710
+[hostwindow] WM_SIZE -> client 1116x699
+[hostwindow] WM_SIZE -> client 1116x689
+[hostwindow] WM_SIZE -> client 1116x680
+[hostwindow] WM_SIZE -> client 1116x667
+[hostwindow] WM_SIZE -> client 1116x661
+[hostwindow] WM_SIZE -> client 1116x654
+[hostwindow] WM_SIZE -> client 1116x642
+[hostwindow] WM_SIZE -> client 1116x633
+[hostwindow] WM_SIZE -> client 1116x623
+[hostwindow] WM_SIZE -> client 1116x614
+[hostwindow] WM_SIZE -> client 1116x611
+[hostwindow] WM_SIZE -> client 1116x606
+[hostwindow] WM_SIZE -> client 1116x604
+[hostwindow] WM_SIZE -> client 1116x602
+[hostwindow] WM_SIZE -> client 1116x601
+[hostwindow] WM_SIZE -> client 1116x600
+[hostwindow] WM_SIZE -> client 1116x599
+[hostwindow] WM_SIZE -> client 1116x598
+[hostwindow] WM_SIZE -> client 1116x593
+[hostwindow] WM_SIZE -> client 1116x592
+[hostwindow] WM_SIZE -> client 1116x730
+[hostwindow] WM_SIZE -> client 743x485
+[hostwindow] WM_DPICHANGED -> scale 1.00
+[hostwindow] WM_SIZE -> client 1116x726
+[hostwindow] WM_SIZE -> client 1676x1092
+[hostwindow] WM_DPICHANGED -> scale 1.50
+[hostwindow] WM_SIZE -> client 1675x1092
+[hostwindow] WM_SIZE -> client 1674x1092
+[hostwindow] WM_SIZE -> client 1670x1092
+[hostwindow] WM_SIZE -> client 1485x1092
+[hostwindow] WM_SIZE -> client 1301x1092
+[hostwindow] WM_SIZE -> client 1207x1092
+[hostwindow] WM_SIZE -> client 1159x1092
+[hostwindow] WM_SIZE -> client 1135x1092
+[hostwindow] WM_SIZE -> client 1129x1092
+[hostwindow] WM_SIZE -> client 1125x1092
+[hostwindow] WM_SIZE -> client 1119x1092
+[hostwindow] WM_SIZE -> client 1108x1092
+[hostwindow] WM_SIZE -> client 1086x1092
+[hostwindow] WM_SIZE -> client 1059x1092
+[hostwindow] WM_SIZE -> client 1041x1092
+[hostwindow] WM_SIZE -> client 1029x1092
+[hostwindow] WM_SIZE -> client 1025x1092
+[hostwindow] WM_SIZE -> client 1019x1092
+[hostwindow] WM_SIZE -> client 1012x1092
+[hostwindow] WM_SIZE -> client 1009x1092
+[hostwindow] WM_SIZE -> client 1006x1092
+[hostwindow] WM_SIZE -> client 1005x1092
+[hostwindow] WM_SIZE -> client 1004x1092
+[hostwindow] WM_SIZE -> client 1002x1092
+[hostwindow] WM_SIZE -> client 1001x1092
+[hostwindow] WM_SIZE -> client 998x1092
+[hostwindow] WM_SIZE -> client 983x1092
+[hostwindow] WM_SIZE -> client 975x1092
+[hostwindow] WM_SIZE -> client 959x1092
+[hostwindow] WM_SIZE -> client 950x1092
+[hostwindow] WM_SIZE -> client 916x1092
+[hostwindow] WM_SIZE -> client 883x1092
+[hostwindow] WM_SIZE -> client 822x1092
+[hostwindow] WM_SIZE -> client 808x1092
+[hostwindow] WM_SIZE -> client 795x1092
+[hostwindow] WM_SIZE -> client 788x1092
+[hostwindow] WM_SIZE -> client 777x1092
+[hostwindow] WM_SIZE -> client 744x1092
+[hostwindow] WM_SIZE -> client 714x1092
+[hostwindow] WM_SIZE -> client 684x1092
+[hostwindow] WM_SIZE -> client 672x1092
+[hostwindow] WM_SIZE -> client 668x1092
+[hostwindow] WM_SIZE -> client 669x1092
+[hostwindow] WM_SIZE -> client 671x1092
+[hostwindow] WM_SIZE -> client 688x1092
+[hostwindow] WM_SIZE -> client 708x1092
+[hostwindow] WM_SIZE -> client 718x1092
+[hostwindow] WM_SIZE -> client 724x1092
+[hostwindow] WM_SIZE -> client 727x1092
+[hostwindow] WM_SIZE -> client 731x1092
+[hostwindow] WM_SIZE -> client 738x1092
+[hostwindow] WM_SIZE -> client 740x1092
+[hostwindow] WM_SIZE -> client 741x1092
+[hostwindow] WM_SIZE -> client 742x1092
+[hostwindow] WM_SIZE -> client 1116x1092
+[hostwindow] WM_SIZE -> client 1116x1091
+[hostwindow] WM_SIZE -> client 1116x1090
+[hostwindow] WM_SIZE -> client 1116x1087
+[hostwindow] WM_SIZE -> client 1116x1078
+[hostwindow] WM_SIZE -> client 1116x1030
+[hostwindow] WM_SIZE -> client 1116x980
+[hostwindow] WM_SIZE -> client 1116x876
+[hostwindow] WM_SIZE -> client 1116x826
+[hostwindow] WM_SIZE -> client 1116x799
+[hostwindow] WM_SIZE -> client 1116x788
+[hostwindow] WM_SIZE -> client 1116x779
+[hostwindow] WM_SIZE -> client 1116x775
+[hostwindow] WM_SIZE -> client 1116x772
+[hostwindow] WM_SIZE -> client 1116x767
+[hostwindow] WM_SIZE -> client 1116x765
+[hostwindow] WM_SIZE -> client 1116x763
+[hostwindow] WM_SIZE -> client 1116x758
+[hostwindow] WM_SIZE -> client 1116x750
+[hostwindow] WM_SIZE -> client 1116x739
+[hostwindow] WM_SIZE -> client 1116x725
+[hostwindow] WM_SIZE -> client 1116x706
+[hostwindow] WM_SIZE -> client 1116x677
+[hostwindow] WM_SIZE -> client 1116x640
+[hostwindow] WM_SIZE -> client 1116x604
+[hostwindow] WM_SIZE -> client 1116x579
+[hostwindow] WM_SIZE -> client 1116x514
+[hostwindow] WM_SIZE -> client 1116x489
+[hostwindow] WM_SIZE -> client 1116x470
+[hostwindow] WM_SIZE -> client 1116x462
+[hostwindow] WM_SIZE -> client 1116x454
+[hostwindow] WM_SIZE -> client 1116x453
+[hostwindow] WM_SIZE -> client 1116x448
+[hostwindow] WM_SIZE -> client 1116x443
+[hostwindow] WM_SIZE -> client 1116x730
+[hostwindow] WM_SIZE -> client 1117x730
+[hostwindow] WM_SIZE -> client 1118x729
+[hostwindow] WM_SIZE -> client 1120x728
+[hostwindow] WM_SIZE -> client 1120x727
+[hostwindow] WM_SIZE -> client 1122x726
+[hostwindow] WM_SIZE -> client 1122x725
+[hostwindow] WM_SIZE -> client 1121x725
+[hostwindow] WM_SIZE -> client 1120x725
+[hostwindow] WM_SIZE -> client 1119x724
+[hostwindow] WM_SIZE -> client 1118x723
+[hostwindow] WM_SIZE -> client 1118x722
+[hostwindow] WM_SIZE -> client 1117x722
+[hostwindow] WM_SIZE -> client 1116x721
+[hostwindow] WM_SIZE -> client 1115x720
+[hostwindow] WM_SIZE -> client 1114x720
+[hostwindow] WM_SIZE -> client 1113x720
+[hostwindow] WM_SIZE -> client 1112x720
+[hostwindow] WM_SIZE -> client 1110x720
+[hostwindow] WM_SIZE -> client 1110x719
+[hostwindow] WM_SIZE -> client 1110x718
+[hostwindow] WM_SIZE -> client 1110x717
+[hostwindow] WM_SIZE -> client 1111x717
+[hostwindow] WM_SIZE -> client 1112x715
+[hostwindow] WM_SIZE -> client 1112x714
+[hostwindow] WM_SIZE -> client 1113x713
+[hostwindow] WM_SIZE -> client 1113x712
+[hostwindow] WM_SIZE -> client 1114x711
+[hostwindow] WM_SIZE -> client 1115x709
+[hostwindow] WM_SIZE -> client 1115x708
+[hostwindow] WM_SIZE -> client 1114x708
+[hostwindow] WM_SIZE -> client 1113x708
+[hostwindow] WM_SIZE -> client 1112x708
+[hostwindow] WM_SIZE -> client 1111x708
+[hostwindow] WM_SIZE -> client 1110x709
+[hostwindow] WM_SIZE -> client 1108x709
+[hostwindow] WM_SIZE -> client 1107x709
+[hostwindow] WM_SIZE -> client 1106x710
+[hostwindow] WM_SIZE -> client 1105x710
+[hostwindow] WM_SIZE -> client 1104x711
+[hostwindow] WM_SIZE -> client 1103x711
+[hostwindow] WM_SIZE -> client 1101x711
+[hostwindow] WM_SIZE -> client 1100x711
+[hostwindow] WM_SIZE -> client 1099x711
+[hostwindow] WM_SIZE -> client 1098x711
+[hostwindow] WM_SIZE -> client 1098x709
+[hostwindow] WM_SIZE -> client 1098x708
+[hostwindow] WM_SIZE -> client 1098x707
+[hostwindow] WM_SIZE -> client 1098x706
+[hostwindow] WM_SIZE -> client 1098x705
+[hostwindow] WM_SIZE -> client 1098x704
+[hostwindow] WM_SIZE -> client 1098x702
+[hostwindow] WM_SIZE -> client 1098x701
+[hostwindow] WM_SIZE -> client 1098x700
+[hostwindow] WM_SIZE -> client 1098x701
+[hostwindow] WM_SIZE -> client 1097x702
+[hostwindow] WM_SIZE -> client 1096x704
+[hostwindow] WM_SIZE -> client 1096x705
+[hostwindow] WM_SIZE -> client 1096x706
+[hostwindow] WM_SIZE -> client 1096x707
+[hostwindow] WM_SIZE -> client 1096x708
+[hostwindow] WM_SIZE -> client 1096x709
+[hostwindow] WM_SIZE -> client 1097x709
+[hostwindow] WM_SIZE -> client 1098x708
+[hostwindow] WM_SIZE -> client 1098x707
+[hostwindow] WM_SIZE -> client 1099x706
+[hostwindow] WM_SIZE -> client 1099x705
+[hostwindow] WM_SIZE -> client 1100x705
+[hostwindow] WM_SIZE -> client 1102x705
+[hostwindow] WM_SIZE -> client 1102x706
+[hostwindow] WM_SIZE -> client 1102x707
+[hostwindow] WM_SIZE -> client 1101x708
+[hostwindow] WM_SIZE -> client 1100x710
+[hostwindow] WM_SIZE -> client 1099x711
+[hostwindow] WM_SIZE -> client 1099x712
+[hostwindow] WM_SIZE -> client 1099x713
+[hostwindow] WM_SIZE -> client 1099x714
+[hostwindow] WM_SIZE -> client 1099x715
+[hostwindow] WM_SIZE -> client 1099x717
+[hostwindow] WM_SIZE -> client 1098x718
+[hostwindow] WM_SIZE -> client 1098x719
+[hostwindow] WM_SIZE -> client 1098x720
+[hostwindow] WM_SIZE -> client 1116x730

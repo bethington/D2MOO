@@ -10,6 +10,24 @@
 // client (curl / the MCP bridge) can still reach this loopback socket even
 // though the game process is elevated -- TCP loopback isn't gated by elevation.
 //
+// ...which is exactly why loopback-only is NOT sufficient on its own: the user's
+// BROWSER also runs on this machine. Measured 2026-08-07: this server answered a
+// cross-origin POST from any web page, because it sent `Access-Control-Allow-
+// Origin: *` AND accepted a JSON body under ANY Content-Type (even none). A POST
+// with `text/plain` and no custom headers is a CORS *simple request*, so a browser
+// sends it with NO preflight -- meaning any site visited while the game ran could
+// reach /asset/poke (arbitrary DWORD write) and /oracle (arbitrary in-process
+// call, any convention) inside this ELEVATED process, and ACAO:* let it read the
+// replies. That is drive-by RCE, not a theoretical CSRF.
+//
+// GUARD: reject any request carrying browser-fetch metadata (`Origin:` or
+// `Sec-Fetch-Site:`) with 403, and emit no CORS headers at all. Every legitimate
+// client here is a non-browser HTTP client (Python urllib in fun-doc / D2MOO
+// tooling, asset-studio's server-side proxy, curl, the MCP bridge) and none of
+// them send those headers; browsers always do. This mirrors the guard the two
+// sibling services already use -- Ghidra :8089 and the fun-doc dashboard :5000
+// both 403 any request bearing an Origin.
+//
 // winsock2 MUST precede windows.h (else winsock.h v1 gets pulled in and clashes).
 #include <winsock2.h>
 #include <ws2tcpip.h>
@@ -22,14 +40,42 @@
 // Router, defined in D2Debugger.LiveDispatch.cpp (same DLL/CRT).
 std::string D2Mcp_HandleRequest(const std::string& method, const std::string& path, const std::string& body);
 
+// Patch-system routes (D2Debugger.patchroutes.cpp). Returns true and fills
+// `out` when it owns the path; false to fall through to the main router. Kept
+// separate so the patch surface does not have to be threaded into the 3,200-line
+// LiveDispatch router, and so the two evolve independently.
+bool D2PatchRoutes_Handle(const std::string& method, const std::string& path,
+                          const std::string& body, std::string& out);
+
+// This process's control port. Slot 0 == 8790 (unchanged, so every existing
+// client keeps working); slot N == 8790+N so a second instance can bind at all.
+extern "C" int D2Instance_ControlPort(void);
+
 namespace
 {
-	const unsigned short kPort = 8790; // 127.0.0.1:8790 -- documented in the plan.
+	// The listening port is resolved at bind time from the instance slot; this is
+	// only the historical default, kept for the log line's sake.
+	const unsigned short kPort = 8790; // 127.0.0.1:8790 -- slot 0; +slot for others.
 
-	// Read one HTTP request. Fills method/path/body. Returns "" on success or a
-	// short error tag. Handles Content-Length bodies; one request per connection.
-	const char* ReadRequest(SOCKET s, std::string& method, std::string& path, std::string& body)
+	// True if the header region contains `name` as the start of a header LINE.
+	// `lower` must already be lowercased; `name` must be lowercase and end in ':'.
+	// Matching on "\r\n<name>" (never a bare substring) keeps this from firing on
+	// a header whose NAME merely ends in the sought token -- e.g. a response-style
+	// "access-control-allow-origin:" must not read as a request "origin:".
+	// The request line is always first, so a real header can never sit at offset 0.
+	bool HasHeaderLine(const std::string& lower, const char* name)
 	{
+		return lower.find(std::string("\r\n") + name) != std::string::npos;
+	}
+
+	// Read one HTTP request. Fills method/path/body, and sets `browserFetch` when
+	// the request carries browser-only fetch metadata (see the SECURITY note at the
+	// top of this file). Returns "" on success or a short error tag. Handles
+	// Content-Length bodies; one request per connection.
+	const char* ReadRequest(SOCKET s, std::string& method, std::string& path, std::string& body,
+	                        bool& browserFetch)
+	{
+		browserFetch = false;
 		std::string data;
 		char buf[4096];
 		size_t headerEnd = std::string::npos;
@@ -55,6 +101,14 @@ namespace
 			size_t p = lower.find("content-length:");
 			if (p != std::string::npos)
 				cl = strtoul(data.c_str() + p + 15, nullptr, 10);
+
+			// Browser-fetch metadata => this came from a web page, not our tooling.
+			// `Origin` is sent by browsers on every cross-origin request and on all
+			// POSTs; `Sec-Fetch-Site` rides along on every modern browser fetch
+			// (including no-cors GETs that omit Origin), so together they cover the
+			// simple-request path that needs no preflight.
+			browserFetch = HasHeaderLine(lower, "origin:")
+			            || HasHeaderLine(lower, "sec-fetch-site:");
 		}
 
 		body = data.substr(headerEnd + 4);
@@ -70,16 +124,21 @@ namespace
 
 	void SendResponse(SOCKET s, const std::string& body, int code = 200)
 	{
-		const char* status = code == 200 ? "200 OK" : (code == 404 ? "404 Not Found" : "400 Bad Request");
+		const char* status =
+			code == 200 ? "200 OK" :
+			code == 403 ? "403 Forbidden" :
+			code == 404 ? "404 Not Found" : "400 Bad Request";
+		// NO Access-Control-* headers, deliberately. Without ACAO a browser cannot
+		// READ a reply even if a request slips through; combined with the 403 guard
+		// in ServerThread it also cannot usefully SEND one. Re-adding ACAO:* here
+		// silently restores the drive-by RCE described at the top of this file.
 		char hdr[320];
 		_snprintf_s(hdr, sizeof(hdr), _TRUNCATE,
 			"HTTP/1.1 %s\r\n"
 			"Content-Type: application/json\r\n"
 			"Content-Length: %zu\r\n"
 			"Connection: close\r\n"
-			"Access-Control-Allow-Origin: *\r\n"
-			"Access-Control-Allow-Methods: GET, POST, OPTIONS\r\n"
-			"Access-Control-Allow-Headers: Content-Type\r\n\r\n",
+			"X-Content-Type-Options: nosniff\r\n\r\n",
 			status, body.size());
 		send(s, hdr, (int)strlen(hdr), 0);
 		if (!body.empty()) send(s, body.c_str(), (int)body.size(), 0);
@@ -111,13 +170,14 @@ namespace
 	// function" (C2712) pattern as DoHandle/SafeHandle above: method/path/body
 	// live in the CALLER's frame (ServerThread), only pointers cross here.
 	const char* g_readErrTmp = nullptr;
-	void DoReadRequest(SOCKET cli, std::string* method, std::string* path, std::string* body)
+	void DoReadRequest(SOCKET cli, std::string* method, std::string* path, std::string* body, bool* browserFetch)
 	{
-		g_readErrTmp = ReadRequest(cli, *method, *path, *body);
+		g_readErrTmp = ReadRequest(cli, *method, *path, *body, *browserFetch);
 	}
-	bool SafeReadRequest(SOCKET cli, std::string* method, std::string* path, std::string* body, const char** errOut)
+	bool SafeReadRequest(SOCKET cli, std::string* method, std::string* path, std::string* body,
+	                     bool* browserFetch, const char** errOut)
 	{
-		__try { DoReadRequest(cli, method, path, body); *errOut = g_readErrTmp; return true; }
+		__try { DoReadRequest(cli, method, path, body, browserFetch); *errOut = g_readErrTmp; return true; }
 		__except (EXCEPTION_EXECUTE_HANDLER) { *errOut = "read-exception"; return false; }
 	}
 
@@ -133,7 +193,7 @@ namespace
 
 		sockaddr_in addr{};
 		addr.sin_family = AF_INET;
-		addr.sin_port = htons(kPort);
+		addr.sin_port = htons((unsigned short)D2Instance_ControlPort()); // 8790 + slot
 		inet_pton(AF_INET, "127.0.0.1", &addr.sin_addr); // loopback ONLY
 		if (bind(srv, (sockaddr*)&addr, sizeof(addr)) != 0) { closesocket(srv); return 1; }
 		if (listen(srv, 16) != 0) { closesocket(srv); return 1; }
@@ -145,7 +205,8 @@ namespace
 
 			std::string method, path, body;
 			const char* e = nullptr;
-			if (!SafeReadRequest(cli, &method, &path, &body, &e))
+			bool browserFetch = false;
+			if (!SafeReadRequest(cli, &method, &path, &body, &browserFetch, &e))
 			{
 				// A fault during read/parse -- close THIS connection only, keep
 				// accepting (this is exactly the gap that used to take the whole
@@ -159,9 +220,36 @@ namespace
 				closesocket(cli);
 				continue;
 			}
-			if (method == "OPTIONS") // CORS preflight
+			// CSRF / drive-by-RCE guard. See the SECURITY note at the top of this
+			// file: this process is ELEVATED and exposes arbitrary memory writes
+			// (/asset/poke) and arbitrary in-process calls (/oracle), so a request
+			// originating from a web page must never reach the router.
+			if (browserFetch)
 			{
-				SendResponse(cli, "{}", 200);
+				SendResponse(cli,
+					"{\"ok\":false,\"error\":\"Cross-origin request refused. This control "
+					"server is for local tooling only and rejects browser-originated "
+					"requests to prevent CSRF / DNS-rebinding against an elevated "
+					"process.\"}", 403);
+				closesocket(cli);
+				continue;
+			}
+			// CORS preflight exists only to serve browsers, and browsers are not
+			// clients here -- refuse rather than advertise permissive methods.
+			if (method == "OPTIONS")
+			{
+				SendResponse(cli, "{\"ok\":false,\"error\":\"CORS not supported\"}", 403);
+				closesocket(cli);
+				continue;
+			}
+
+			// Patch/instance routes first -- they are cheap, pure reads/writes of
+			// the patch registry and never touch game memory, so they stay out of
+			// the oracle router's heavier path (and out of its file).
+			std::string patchResp;
+			if (D2PatchRoutes_Handle(method, path, body, patchResp))
+			{
+				SendResponse(cli, patchResp);
 				closesocket(cli);
 				continue;
 			}

@@ -1,6 +1,6 @@
 {
   "name": "ClearUnitSelectionState",
-  "addr": 1873634064,
+  "addr": 1873809792,
   "callconv": "stdcall",
   "ret": "void",
   "args": [],
@@ -9,5 +9,5 @@
     {}
   ],
   "module": "D2Client.dll",
-  "rva": 156432
+  "rva": 332160
 }

@@ -1,6 +1,6 @@
 {
   "name": "GetLastError",
-  "addr": 1873763776,
+  "addr": 1874002656,
   "callconv": "stdcall",
   "ret": "u32",
   "args": [],
@@ -17,8 +17,13 @@
     {},
     {},
     {},
+    {},
+    {},
+    {},
+    {},
+    {},
     {}
   ],
   "module": "D2Client.dll",
-  "rva": 286144
+  "rva": 525024
 }

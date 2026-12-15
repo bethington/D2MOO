@@ -1,6 +1,6 @@
 {
   "name": "ClearTextQueueEntries",
-  "addr": 1873714224,
+  "addr": 1873980528,
   "callconv": "stdcall",
   "ret": "void",
   "args": [],
@@ -15,13 +15,8 @@
     {},
     {},
     {},
-    {},
-    {},
-    {},
-    {},
-    {},
     {}
   ],
   "module": "D2Client.dll",
-  "rva": 236592
+  "rva": 502896
 }

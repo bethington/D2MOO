@@ -9,15 +9,15 @@
     "at_hits": 0,
     "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 253,
-    "saturated_sessions": 6
+    "last_hits": 138,
+    "saturated_sessions": 11
   },
   "D2Common.dll:0x6fd51080": {
     "at_hits": 0,
     "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 253,
-    "saturated_sessions": 6
+    "last_hits": 138,
+    "saturated_sessions": 11
   },
   "D2Common.dll:0x6fd510b0": {
     "at_hits": 0,
@@ -45,11 +45,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd513b0": {
-    "at_hits": 13449936,
+    "at_hits": 7634876,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1093109230,
-    "saturated_sessions": 43
+    "last_hits": 25339083,
+    "saturated_sessions": 70
   },
   "D2Common.dll:0x6fd514d0": {
     "at_hits": 0,
@@ -57,11 +57,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd51500": {
-    "at_hits": 9620,
+    "at_hits": 8340,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1316468,
-    "saturated_sessions": 49
+    "last_hits": 706596,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd51550": {
     "at_hits": 0,
@@ -77,18 +77,18 @@
     "saturated_sessions": 1
   },
   "D2Common.dll:0x6fd51770": {
-    "at_hits": 86,
+    "at_hits": 82,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 3342,
-    "saturated_sessions": 30
+    "last_hits": 1820,
+    "saturated_sessions": 49
   },
   "D2Common.dll:0x6fd517a0": {
-    "at_hits": 1986,
+    "at_hits": 1964,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 19982,
-    "saturated_sessions": 45
+    "last_hits": 11470,
+    "saturated_sessions": 73
   },
   "D2Common.dll:0x6fd5a0b0": {
     "at_hits": 0,
@@ -125,11 +125,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd68e30": {
-    "at_hits": 6925,
+    "at_hits": 5965,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 987061,
-    "saturated_sessions": 49
+    "last_hits": 529657,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd68e90": {
     "at_hits": 0,
@@ -138,11 +138,11 @@
     "last_hits": 16
   },
   "D2Common.dll:0x6fd68ef0": {
-    "at_hits": 17390,
+    "at_hits": 14990,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 2467730,
-    "saturated_sessions": 49
+    "last_hits": 1324220,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd6a2a0": {
     "at_hits": 0,
@@ -207,35 +207,35 @@
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 548,
-    "saturated_sessions": 10
+    "saturated_sessions": 14
   },
   "D2Common.dll:0x6fd6dfb0": {
     "at_hits": 546,
     "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 626,
-    "saturated_sessions": 17
+    "last_hits": 592,
+    "saturated_sessions": 21
   },
   "D2Common.dll:0x6fd6e190": {
-    "at_hits": 1888,
+    "at_hits": 1884,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 5523,
-    "saturated_sessions": 37
+    "last_hits": 3822,
+    "saturated_sessions": 58
   },
   "D2Common.dll:0x6fd6e8c0": {
     "at_hits": 36513,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 193923,
-    "saturated_sessions": 44
+    "last_hits": 117358,
+    "saturated_sessions": 72
   },
   "D2Common.dll:0x6fd6e8f0": {
-    "at_hits": 1083619,
+    "at_hits": 1001899,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 84760446,
-    "saturated_sessions": 48
+    "last_hits": 44776738,
+    "saturated_sessions": 76
   },
   "D2Common.dll:0x6fd721c0": {
     "at_hits": 0,
@@ -274,18 +274,18 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd72920": {
-    "at_hits": 4679,
+    "at_hits": 4359,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 337301,
-    "saturated_sessions": 49
+    "last_hits": 181878,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd729d0": {
-    "at_hits": 1154,
+    "at_hits": 994,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 164510,
-    "saturated_sessions": 49
+    "last_hits": 88276,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd72a20": {
     "at_hits": 0,
@@ -323,11 +323,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd72e70": {
-    "at_hits": 53501,
+    "at_hits": 46141,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 7567917,
-    "saturated_sessions": 50
+    "last_hits": 4061133,
+    "saturated_sessions": 78
   },
   "D2Common.dll:0x6fd72ec0": {
     "at_hits": 0,
@@ -342,25 +342,25 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd730a0": {
-    "at_hits": 421251,
+    "at_hits": 411571,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 10473857,
-    "saturated_sessions": 49
+    "last_hits": 5779404,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd73230": {
-    "at_hits": 10404,
+    "at_hits": 8964,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1480608,
-    "saturated_sessions": 49
+    "last_hits": 794502,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd73330": {
-    "at_hits": 26643,
+    "at_hits": 22963,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 3783851,
-    "saturated_sessions": 50
+    "last_hits": 2030459,
+    "saturated_sessions": 78
   },
   "D2Common.dll:0x6fd73360": {
     "at_hits": 0,
@@ -381,11 +381,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd73450": {
-    "at_hits": 2308,
+    "at_hits": 1988,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 329020,
-    "saturated_sessions": 49
+    "last_hits": 176552,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd734a0": {
     "at_hits": 0,
@@ -444,50 +444,50 @@
     "at_hits": 1017,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 27767,
-    "saturated_sessions": 38
+    "last_hits": 14392,
+    "saturated_sessions": 60
   },
   "D2Common.dll:0x6fd738b0": {
     "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 3991,
-    "saturated_sessions": 10
+    "saturated_sessions": 14
   },
   "D2Common.dll:0x6fd738e0": {
     "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 2128,
-    "saturated_sessions": 11
+    "saturated_sessions": 15
   },
   "D2Common.dll:0x6fd73940": {
-    "at_hits": 195844,
+    "at_hits": 193044,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 3063535,
-    "saturated_sessions": 51
+    "last_hits": 1725120,
+    "saturated_sessions": 79
   },
   "D2Common.dll:0x6fd73990": {
     "at_hits": 66,
-    "counted_this_session": true,
+    "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 736,
-    "saturated_sessions": 8
+    "last_hits": 401,
+    "saturated_sessions": 18
   },
   "D2Common.dll:0x6fd739e0": {
     "at_hits": 66,
-    "counted_this_session": true,
+    "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 736,
-    "saturated_sessions": 6
+    "last_hits": 401,
+    "saturated_sessions": 16
   },
   "D2Common.dll:0x6fd73a40": {
     "at_hits": 194,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 2394,
-    "saturated_sessions": 20
+    "last_hits": 1294,
+    "saturated_sessions": 36
   },
   "D2Common.dll:0x6fd73a90": {
     "at_hits": 0,
@@ -499,36 +499,36 @@
     "at_hits": 194,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 2394,
-    "saturated_sessions": 20
+    "last_hits": 1294,
+    "saturated_sessions": 36
   },
   "D2Common.dll:0x6fd73b40": {
-    "at_hits": 5119,
+    "at_hits": 4479,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 660783,
-    "saturated_sessions": 50
+    "last_hits": 354767,
+    "saturated_sessions": 78
   },
   "D2Common.dll:0x6fd73bc0": {
     "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 625,
-    "saturated_sessions": 11
+    "saturated_sessions": 15
   },
   "D2Common.dll:0x6fd73c10": {
     "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 625,
-    "saturated_sessions": 10
+    "saturated_sessions": 14
   },
   "D2Common.dll:0x6fd73c50": {
     "at_hits": 359,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 27229,
-    "saturated_sessions": 38
+    "last_hits": 13794,
+    "saturated_sessions": 59
   },
   "D2Common.dll:0x6fd73d70": {
     "at_hits": 0,
@@ -541,14 +541,14 @@
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 2634,
-    "saturated_sessions": 11
+    "saturated_sessions": 15
   },
   "D2Common.dll:0x6fd73ef0": {
-    "at_hits": 102514,
+    "at_hits": 88354,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 14559580,
-    "saturated_sessions": 66
+    "last_hits": 7812841,
+    "saturated_sessions": 94
   },
   "D2Common.dll:0x6fd741d0": {
     "at_hits": 0,
@@ -566,8 +566,8 @@
     "at_hits": 1721,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 8665,
-    "saturated_sessions": 37
+    "last_hits": 5317,
+    "saturated_sessions": 58
   },
   "D2Common.dll:0x6fd742d0": {
     "at_hits": 0,
@@ -588,11 +588,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd74430": {
-    "at_hits": 108973,
+    "at_hits": 100173,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 9235143,
-    "saturated_sessions": 49
+    "last_hits": 4973678,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd745c0": {
     "at_hits": 0,
@@ -614,11 +614,11 @@
     "last_hits": 45
   },
   "D2Common.dll:0x6fd74bf0": {
-    "at_hits": 53288,
+    "at_hits": 45928,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 7567704,
-    "saturated_sessions": 50
+    "last_hits": 4060920,
+    "saturated_sessions": 78
   },
   "D2Common.dll:0x6fd74c30": {
     "at_hits": 0,
@@ -643,22 +643,22 @@
     "at_hits": 396,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 2636,
-    "saturated_sessions": 25
+    "last_hits": 1556,
+    "saturated_sessions": 42
   },
   "D2Common.dll:0x6fd74eb0": {
-    "at_hits": 1158,
+    "at_hits": 998,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 164514,
-    "saturated_sessions": 56
+    "last_hits": 88280,
+    "saturated_sessions": 84
   },
   "D2Common.dll:0x6fd76d40": {
-    "at_hits": 4043,
+    "at_hits": 3483,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 575790,
-    "saturated_sessions": 58
+    "last_hits": 308971,
+    "saturated_sessions": 86
   },
   "D2Common.dll:0x6fd77120": {
     "at_hits": 0,
@@ -685,53 +685,53 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd7f1b0": {
-    "at_hits": 59675242,
+    "at_hits": 37790118,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 5008105715,
-    "saturated_sessions": 42
+    "last_hits": 95375844,
+    "saturated_sessions": 68
   },
   "D2Common.dll:0x6fd7fe10": {
-    "at_hits": 112425169,
+    "at_hits": 72730428,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 9439049354,
-    "saturated_sessions": 43
+    "last_hits": 151410273,
+    "saturated_sessions": 68
   },
   "D2Common.dll:0x6fd80240": {
-    "at_hits": 20171576,
+    "at_hits": 12583696,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1680365452,
-    "saturated_sessions": 43
+    "last_hits": 29611580,
+    "saturated_sessions": 69
   },
   "D2Common.dll:0x6fd80290": {
-    "at_hits": 20147633,
+    "at_hits": 12563214,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1676944954,
-    "saturated_sessions": 43
+    "last_hits": 27776934,
+    "saturated_sessions": 69
   },
   "D2Common.dll:0x6fd80420": {
-    "at_hits": 99876725,
+    "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 8407048942,
-    "saturated_sessions": 44
+    "last_hits": 124621135,
+    "saturated_sessions": 68
   },
   "D2Common.dll:0x6fd80460": {
-    "at_hits": 99876670,
+    "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 8407030819,
-    "saturated_sessions": 44
+    "last_hits": 124611448,
+    "saturated_sessions": 68
   },
   "D2Common.dll:0x6fd804e0": {
-    "at_hits": 909472,
+    "at_hits": 15490,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 47849380,
-    "saturated_sessions": 47
+    "last_hits": 1398802,
+    "saturated_sessions": 74
   },
   "D2Common.dll:0x6fd811b0": {
     "at_hits": 0,
@@ -771,11 +771,11 @@
     "last_hits": 15
   },
   "D2Common.dll:0x6fd845d0": {
-    "at_hits": 419,
+    "at_hits": 321,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 97857,
-    "saturated_sessions": 48
+    "last_hits": 52359,
+    "saturated_sessions": 76
   },
   "D2Common.dll:0x6fd84620": {
     "at_hits": 0,
@@ -783,11 +783,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd84860": {
-    "at_hits": 42,
+    "at_hits": 32,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 11421,
-    "saturated_sessions": 44
+    "last_hits": 6050,
+    "saturated_sessions": 70
   },
   "D2Common.dll:0x6fd84870": {
     "at_hits": 0,
@@ -795,11 +795,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd848a0": {
-    "at_hits": 42,
+    "at_hits": 32,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 11538,
-    "saturated_sessions": 44
+    "last_hits": 6115,
+    "saturated_sessions": 70
   },
   "D2Common.dll:0x6fd848d0": {
     "at_hits": 0,
@@ -808,11 +808,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd848f0": {
-    "at_hits": 6469,
+    "at_hits": 4969,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1482668,
-    "saturated_sessions": 49
+    "last_hits": 792240,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fd84950": {
     "at_hits": 0,
@@ -828,29 +828,29 @@
     "at_hits": 3,
     "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 422,
-    "saturated_sessions": 11
+    "last_hits": 230,
+    "saturated_sessions": 17
   },
   "D2Common.dll:0x6fd84a40": {
-    "at_hits": 50,
+    "at_hits": 40,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 11327,
-    "saturated_sessions": 42
+    "last_hits": 5999,
+    "saturated_sessions": 68
   },
   "D2Common.dll:0x6fd84aa0": {
-    "at_hits": 200,
+    "at_hits": 146,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 48284,
-    "saturated_sessions": 46
+    "last_hits": 25690,
+    "saturated_sessions": 74
   },
   "D2Common.dll:0x6fd84ab0": {
-    "at_hits": 200,
+    "at_hits": 146,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 48284,
-    "saturated_sessions": 46
+    "last_hits": 25690,
+    "saturated_sessions": 74
   },
   "D2Common.dll:0x6fd84b20": {
     "at_hits": 0,
@@ -863,11 +863,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd84b80": {
-    "at_hits": 3864406,
+    "at_hits": 2523440,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 324893057,
-    "saturated_sessions": 43
+    "last_hits": 6768164,
+    "saturated_sessions": 70
   },
   "D2Common.dll:0x6fd84c00": {
     "at_hits": 0,
@@ -881,18 +881,18 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd84c60": {
-    "at_hits": 92,
+    "at_hits": 64,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 24820,
-    "saturated_sessions": 44
+    "last_hits": 13080,
+    "saturated_sessions": 72
   },
   "D2Common.dll:0x6fd84c70": {
-    "at_hits": 5325,
+    "at_hits": 4095,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1235745,
-    "saturated_sessions": 50
+    "last_hits": 660585,
+    "saturated_sessions": 78
   },
   "D2Common.dll:0x6fd84cd0": {
     "at_hits": 0,
@@ -926,14 +926,14 @@
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 1313,
-    "saturated_sessions": 12
+    "saturated_sessions": 16
   },
   "D2Common.dll:0x6fd86750": {
     "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 1313,
-    "saturated_sessions": 12
+    "saturated_sessions": 16
   },
   "D2Common.dll:0x6fd87320": {
     "at_hits": 0,
@@ -942,25 +942,25 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd87400": {
-    "at_hits": 355,
+    "at_hits": 273,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 82383,
-    "saturated_sessions": 47
+    "last_hits": 44039,
+    "saturated_sessions": 75
   },
   "D2Common.dll:0x6fd874e0": {
-    "at_hits": 15978,
+    "at_hits": 13566,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 2466318,
-    "saturated_sessions": 47
+    "last_hits": 1322796,
+    "saturated_sessions": 75
   },
   "D2Common.dll:0x6fd87de0": {
-    "at_hits": 1032,
+    "at_hits": 799,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 225318,
-    "saturated_sessions": 48
+    "last_hits": 119836,
+    "saturated_sessions": 76
   },
   "D2Common.dll:0x6fd87ec0": {
     "at_hits": 0,
@@ -1010,11 +1010,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd8b270": {
-    "at_hits": 355,
+    "at_hits": 273,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 82383,
-    "saturated_sessions": 46
+    "last_hits": 44039,
+    "saturated_sessions": 74
   },
   "D2Common.dll:0x6fd8b440": {
     "at_hits": 0,
@@ -1023,11 +1023,11 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd8b470": {
-    "at_hits": 2130,
+    "at_hits": 1638,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 494298,
-    "saturated_sessions": 50
+    "last_hits": 264234,
+    "saturated_sessions": 78
   },
   "D2Common.dll:0x6fd8b690": {
     "at_hits": 0,
@@ -1054,18 +1054,18 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd8e980": {
-    "at_hits": 7704762,
+    "at_hits": 5027210,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 645520270,
-    "saturated_sessions": 45
+    "last_hits": 11253430,
+    "saturated_sessions": 71
   },
   "D2Common.dll:0x6fd93710": {
-    "at_hits": 10422,
+    "at_hits": 8982,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 1480686,
-    "saturated_sessions": 47
+    "last_hits": 794550,
+    "saturated_sessions": 75
   },
   "D2Common.dll:0x6fd95620": {
     "at_hits": 0,
@@ -1100,18 +1100,18 @@
     "saturated_sessions": 1
   },
   "D2Common.dll:0x6fd9db70": {
-    "at_hits": 3841486,
+    "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 321213995,
-    "saturated_sessions": 43
+    "last_hits": 4796704,
+    "saturated_sessions": 67
   },
   "D2Common.dll:0x6fd9dd70": {
-    "at_hits": 1156,
+    "at_hits": 996,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 164512,
-    "saturated_sessions": 57
+    "last_hits": 88278,
+    "saturated_sessions": 85
   },
   "D2Common.dll:0x6fd9dfd0": {
     "at_hits": 0,
@@ -1132,18 +1132,18 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fd9e1d0": {
-    "at_hits": 199757655,
+    "at_hits": 0,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 16813915722,
-    "saturated_sessions": 38
+    "last_hits": 249144994,
+    "saturated_sessions": 62
   },
   "D2Common.dll:0x6fd9e550": {
     "at_hits": 33,
     "counted_this_session": false,
     "distinct": 0,
-    "last_hits": 363,
-    "saturated_sessions": 3
+    "last_hits": 198,
+    "saturated_sessions": 8
   },
   "D2Common.dll:0x6fd9e5a0": {
     "at_hits": 0,
@@ -1162,7 +1162,7 @@
     "counted_this_session": true,
     "distinct": 0,
     "last_hits": 749,
-    "saturated_sessions": 9
+    "saturated_sessions": 13
   },
   "D2Common.dll:0x6fdae840": {
     "at_hits": 0,
@@ -1182,25 +1182,25 @@
     "last_hits": 0
   },
   "D2Common.dll:0x6fdbcc30": {
-    "at_hits": 1731,
+    "at_hits": 1491,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 246765,
-    "saturated_sessions": 46
+    "last_hits": 188281,
+    "saturated_sessions": 74
   },
   "D2Common.dll:0x6fdc1960": {
-    "at_hits": 970672,
+    "at_hits": 68129,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 56452789,
-    "saturated_sessions": 50
+    "last_hits": 6014988,
+    "saturated_sessions": 77
   },
   "D2Common.dll:0x6fdc19a0": {
-    "at_hits": 860954,
+    "at_hits": 773628,
     "counted_this_session": true,
     "distinct": 0,
-    "last_hits": 90212821,
-    "saturated_sessions": 48
+    "last_hits": 48021679,
+    "saturated_sessions": 76
   },
   "D2Common.dll:0x6fdc19f0": {
     "at_hits": 0,

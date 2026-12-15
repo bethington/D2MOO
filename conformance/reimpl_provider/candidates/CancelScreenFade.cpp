@@ -3,8 +3,7 @@
 // D2MOO_REIMPL_EXPORT: CancelScreenFade
 extern "C" void __stdcall CancelScreenFade(void)
 {
-    char* base = (char*)D2MOO_Resolve("g_bClickActionActive");
-    if (!base)
-        return;
-    *base = 0;
+    void* p = D2MOO_Resolve("g_bFadeState");
+    if (!p) return;
+    *(uint8_t*)p = 0;
 }

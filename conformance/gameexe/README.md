@@ -1,3 +1,40 @@
+> # RETIRED 2026-08-16 — the work moved to d2-decomp
+>
+> **Nothing here is deleted, and nothing here was wrong.** This lab was overtaken
+> rather than abandoned, and the parts worth keeping have been verified and
+> absorbed:
+>
+> | What | Where it lives now |
+> | --- | --- |
+> | The 10 byte-exact launcher functions | `d2-decomp/functions/game-113c/launcher.c` — recorded in that corpus's `matched.json`, re-verified on every gate run |
+> | The reconstruction playbook | `d2-decomp/plans/archive/d2moo-gameexe/playbook.md`, referenced by `plans/03-c-conversion.md` |
+> | `EQUIVALENCE_FINDING.md`, `ROADMAP.md`, this file, `src/` | `d2-decomp/plans/archive/d2moo-gameexe/` — verbatim, each under its own tombstone |
+> | The stopping rule | folded into `d2-decomp/plans/03-c-conversion.md` |
+>
+> **Two things below are overruled.**
+>
+> 1. **The rung ladder.** `CONF_BYTEMATCH > CONF_TRACE > CONF_VECTORS >
+>    CONF_DRAFT` is no longer the definition of done. Byte-identical is the gate
+>    for anything entering the build; behavioural proof survives as a
+>    `c-equivalent` state that is **never spliced**. Admitting a behavioural tier
+>    into the artifact dissolves the property that makes `sha256` a total oracle.
+> 2. **The trace harness**, in favour of `reimpl`-style differential `/call`.
+>
+> **And one count here is wrong.** "Reconstruction status: 9/24" is one short —
+> ten reproduce. `GAME_InitializeCommandLineFromRegistry` is named in no list in
+> this directory; `trace/EQUIVALENCE_FINDING.md` calls it "SaveCmdLine 264B
+> first-try" and moves on. Three documents written here on 2026-08-08 say 7, 9
+> and 10 respectively, in the order they were written. Ten is right, settled by
+> comparing every symbol in the compiled TU against all 24 functions in
+> `launcher_manifest.json` rather than by trusting any of the three lists.
+>
+> Start at `d2-decomp/plans/00-north-star.md`; the salvage record is
+> `d2-decomp/plans/archive/d2moo-gameexe/README.md`.
+>
+> Kept because a decision you cannot re-read is a decision you will re-litigate.
+
+---
+
 # Game.exe conformance — byte-match verification
 
 Game.exe is the worst case for the existing CONF_ ladder: `CONF_BATTLETESTED`

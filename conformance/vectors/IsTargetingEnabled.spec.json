@@ -1,6 +1,6 @@
 {
   "name": "IsTargetingEnabled",
-  "addr": 1873762976,
+  "addr": 1873980592,
   "callconv": "stdcall",
   "ret": "u32",
   "args": [],
@@ -25,5 +25,5 @@
     {}
   ],
   "module": "D2Client.dll",
-  "rva": 285344
+  "rva": 502960
 }

@@ -58,6 +58,34 @@ Located in `D2.Detours.patches/VERSION/`:
 - `GetPatchAction()` returns: `FunctionReplaceOriginalByPatch`, `FunctionReplacePatchByOriginal`, `PointerReplace*`, or `Ignore`
 - Patching is bidirectional and opt-in per function
 
+### Live-game patch system (D2Debugger, runtime — distinct from the above)
+`source/D2Debugger/` carries a **runtime** patch system for development work: a
+uniform, listable, toggleable set of behaviour changes applied to the *running*
+game, config-driven via `d2patches.json`. Full docs: `doc/Patching.md`
+("Live-game patch system"); worked config: `conformance/tools/d2patches.example.json`;
+launcher: `conformance/tools/launch_profile.ps1`.
+- Descriptor + API: `include/D2Debugger.patch.h`. Each `D2Patch` has a **stage**
+  (early/modules/runtime) and an Apply/Revert pair. Prefer an **API seam** (works
+  on stock and reimplemented `Game.exe` alike); the byte-patch fallback verifies
+  original bytes + a build fingerprint and **refuses** on mismatch (a refusal is a
+  reported state, never a silent no-op).
+- Pure config layer `src/D2Debugger.patchconfig.{h,cpp}` is unit-tested with no
+  game: `ctest -R D2DebuggerPatchTests` (needs `-DBUILD_TESTING=ON`).
+- Shipped patches: `multi_instance` (D2gfx `FindWindowA("Diablo II")` seam),
+  `exception_passthru`, `anti_anti_debug` + `wait_for_debugger`, `force_windowed`,
+  `focus_nopause`, `force_load_dlls`, `virtual_clock`, `diag_capture`.
+- **Instance slots**: the DLL claims the lowest free slot; **slot 0 keeps the
+  legacy ports 8790 (control) + 8791 (audio stream) + `imgui.ini` + crash dir
+  exactly** (existing tooling untouched). Ports step by **10** per slot (slot 0
+  owns two adjacent ports, so a stride of 1 would collide slot 1's control with
+  slot 0's audio) → slot N gets control `:8790+10N`, audio `:8791+10N`,
+  `imgui.N.ini`, `crashes.N`.
+- **Profiles** select alternate binaries; the launcher picks `Game.exe`, the DLL
+  redirects the rest in-process. Identity is the **content hash**, not the label —
+  `GET /instance` reports what actually loaded and flags drift.
+- HTTP (on `8790+slot`): `GET /patch/list`, `POST /patch/enable|disable`,
+  `GET /instance`, `GET /patch/diag`, `POST /clock`.
+
 ## Code Conventions
 
 ### Style

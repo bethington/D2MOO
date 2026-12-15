@@ -11,6 +11,7 @@
 
 #include "D2Debugger.h"
 #include "D2Debugger.theme.h"
+#include "d2patch.h"   // D2Instance_IniPath / slot, for the per-instance ini
 
 // Data
 struct DebuggerData
@@ -180,6 +181,14 @@ int D2DebuggerInit()
     //io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard;     // Enable Keyboard Controls
     //io.ConfigFlags |= ImGuiConfigFlags_NavEnableGamepad;      // Enable Gamepad Controls
 
+    // Per-instance settings file. Slot 0 keeps the historical "imgui.ini" beside
+    // Game.exe unchanged; a second copy gets "imgui.1.ini" so the two do not
+    // overwrite each other's layout on exit -- the specific breakage that made
+    // running two instances useless before the slot existed. The path string is
+    // owned by the patch core and outlives the context, so pointing IniFilename
+    // at it directly is safe.
+    io.IniFilename = D2Instance_IniPath();
+
     // Setup Dear ImGui style -- dark, with hints of Diablo II
     // (D2Debugger.theme.cpp). Before ApplyUiScale below, which multiplies the
     // theme's base spacing/rounding for the monitor's DPI.
@@ -325,6 +334,8 @@ extern "C" void D2Asset_InstallEarlyRegHook();   // pre-table-load overlay auto-
 extern "C" void D2Crash_Install();               // fault observer (D2Debugger.crash.cpp)
 extern "C" void D2AudioCap_Install();            // DirectSound capture + mixer (D2Debugger.audiocap.cpp)
 extern "C" void D2AudioStream_Start();           // FLAC/WebSocket audio stream (D2Debugger.audiostream.cpp)
+extern "C" void D2Patch_InstallDeferred();       // MODULES/RUNTIME patches (D2Debugger.patchcore.cpp)
+extern "C" void D2DebugPatchPanel();             // the Patches panel (D2Debugger.patchpanel.cpp)
 
 static DWORD WINAPI StandaloneThread(LPVOID)
 {
@@ -364,6 +375,13 @@ static DWORD WINAPI StandaloneThread(LPVOID)
     // DllMain ran (idempotent; normally already installed by StartStandalone).
     D2Asset_InstallEarlyRegHook();
 
+    // The game's DLLs are mapped by now, so apply the MODULES/RUNTIME patches
+    // (focus_nopause, force_load_dlls, virtual_clock) and record which alternate
+    // binaries actually loaded, with their content hashes. The EARLY patches ran
+    // in DllMain; this is the deferred half that would deadlock under the loader
+    // lock (it may LoadLibrary and it hashes files).
+    D2Patch_InstallDeferred();
+
     // Top-most, and filling its monitor (the game may be borderless-fullscreen,
     // so a non-topmost window at the game's rect would hide behind it). The
     // geometry itself is owned by D2Host_ApplyStartupLayout, called from
@@ -386,6 +404,7 @@ static DWORD WINAPI StandaloneThread(LPVOID)
         // position for a frame on every snap.
         D2Snap_NewFrame();        // magnetic 9-point snapping + remembered anchors
         D2DebugLiveDispatch();    // unified function browser (profiler tree + dispatch control)
+        D2DebugPatchPanel();      // live-game patches, instance slot, alternate binaries
         D2DebugGamePanel();       // the game itself, as a movable panel
         D2DebuggerEndFrame(true);
         // NOTE: the game-thread call queue is deliberately NOT pumped here --

@@ -1,3 +1,12 @@
+> **RETIRED 2026-08-16 — see [`README.md`](README.md) in this directory.**
+> Decision 4, the tiered ladder for "done" (*"100% byte-exact is not the gate"*),
+> is **overruled**: byte-identical is the gate for anything entering the build.
+> Its "7 byte-exact" is also stale in both directions — ten reproduce, and the
+> count had already moved twice on the day this was written. The work now lives
+> in `d2-decomp`. Nothing below is edited.
+
+---
+
 # Byte-exact reconstruction — from manual proof to one-click workflow
 
 **Written 2026-08-08.** Big-picture roadmap for turning the Game.exe

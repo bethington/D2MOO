@@ -2277,6 +2277,173 @@ std::string D2Mcp_HandleRequest(const std::string& method, const std::string& pa
 	}
 
 	// POST /oracle -- GENERAL arbitrary-ABI direct-call oracle (design detail B).
+	// POST /call_original -- call ONE function in the live game and return what it
+	// did. No reimpl required, which is the whole point.
+	//
+	// WHY THIS EXISTS. /oracle below is a DIFFERENTIAL oracle: it resolves the
+	// original AND a provider reimpl, calls both, and diffs. That makes it useless
+	// for the question "what does this function actually do?", because it refuses
+	// (`reimpl not found`) for every function D2MOO has not reimplemented -- i.e.
+	// virtually all of the ~60K functions in the Ghidra database. A documentation
+	// agent that can read and decompile but cannot TEST a claim is stuck guessing;
+	// this route lets it form a hypothesis, call the function with chosen inputs,
+	// and confirm or refute it against the running game instead of against another
+	// model's opinion.
+	//
+	// Body spec:
+	//   { "module":"D2Common.dll", "rva":"0x4dac0",     // PREFERRED (runtime base)
+	//     "addr": 1876234240,                            // absolute; WRONG if relocated
+	//     "callconv":"stdcall|cdecl|fastcall|thiscall",  // default stdcall
+	//     "ret":"void|i8|u8|i16|u16|i32|u32|i64|u64",    // default void
+	//     "args":[ {"kind":"i32","value":100},
+	//              {"kind":"buf","bytes":64,"hex":"00.."} ],   // max 8 slots
+	//     "onGameThread": false, "timeout_ms": 2500 }
+	//
+	// Buffer args are allocated per call, optionally seeded from "hex", and read
+	// BACK in the response, so an out-parameter mutator is observable.
+	//
+	// SAFETY. Calling is the dangerous half of this server (hooking is not -- see
+	// the Interceptor/Detours note elsewhere). A totally-wrong address faults and
+	// SEH contains it; a SLIGHTLY wrong one runs real code from the middle of a
+	// function and can corrupt live game state or a save file, which no restart
+	// undoes. So: module+rva is the documented path (a Ghidra ABSOLUTE address is
+	// wrong for any relocated module -- D2Client/D2Game/D2Net routinely relocate),
+	// IsCallableAddress gates the target, and the whole call runs under the
+	// caller's SEH guard. The agent-facing gate lives in the bridge
+	// (GHIDRA_MCP_ORACLE_CALL=1) so this cannot fire by accident.
+	if (seg[0] == "call_original" && seg.size() == 1 && method == "POST")
+	{
+		JP jp(body); JVal spec = jp.val();
+
+		void* fn = nullptr;
+		const char* via = "";
+		const std::string mod = spec.s("module");
+		if (!mod.empty())
+			if (const JVal* jr = spec.find("rva"))
+			{
+				unsigned int rva = 0;
+				if (jr->type == JVal::NUM) rva = (unsigned int)jr->num;
+				else if (jr->type == JVal::STR) rva = (unsigned int)strtoul(jr->str.c_str(), nullptr, 0);
+				if (!GetModuleHandleA(mod.c_str()))
+					return ErrJson((std::string("module not loaded in the game process: ") + mod).c_str());
+				fn = ResolveModuleRva(mod.c_str(), rva);
+				via = "module+rva";
+			}
+		if (!fn) if (const JVal* ja = spec.find("addr"))
+			if (ja->type == JVal::NUM) { fn = (void*)(uintptr_t)(unsigned int)ja->num; via = "addr"; }
+		if (!fn) return ErrJson("target not resolved (supply module+rva, or addr)");
+		if (!IsCallableAddress(fn))
+			return ErrJson("target is not callable (address is not in an executable region)");
+
+		const int cc = ParseCallConv(spec.s("callconv", "stdcall"));
+		if (cc < 0) return ErrJson("bad callconv (cdecl|stdcall|fastcall|thiscall)");
+		const std::string ret = spec.s("ret", "void");
+		const bool retIsVoid = (ret == "void" || ret.empty());
+		const bool ret64 = (ret == "i64" || ret == "u64");
+		const uint64_t retMask = RetMask(ret);
+
+		// Marshal args. Scalars go in the slot; buffers get a per-call allocation
+		// whose ADDRESS goes in the slot, so the callee writes into memory we own
+		// and we can read it back below.
+		std::vector<std::vector<uint8_t>> bufs;
+		std::vector<uint32_t> slots;
+		std::vector<int> isBufAt;
+		if (const JVal* ja = spec.find("args"))
+			if (ja->type == JVal::ARR)
+				for (const JVal& e : ja->arr)
+				{
+					const std::string kind = e.s("kind", "i32");
+					const bool isBuf = (kind == "buf" || kind == "ptr" || kind == "out");
+					std::vector<uint8_t> b;
+					if (isBuf)
+					{
+						int bytes = 4;
+						if (const JVal* jb = e.find("bytes")) if (jb->type == JVal::NUM) bytes = (int)jb->num;
+						if (bytes < 1) bytes = 1;
+						if (bytes > 4096) bytes = 4096;
+						b.assign((size_t)bytes, 0);
+						// optional seed contents
+						if (const JVal* jh = e.find("hex"))
+							if (jh->type == JVal::STR)
+								for (size_t i = 0; i * 2 + 1 < jh->str.size() && i < b.size(); ++i)
+								{
+									auto nyb = [](char c)->int {
+										if (c >= '0' && c <= '9') return c - '0';
+										if (c >= 'a' && c <= 'f') return c - 'a' + 10;
+										if (c >= 'A' && c <= 'F') return c - 'A' + 10;
+										return 0; };
+									b[i] = (uint8_t)((nyb(jh->str[i * 2]) << 4) | nyb(jh->str[i * 2 + 1]));
+								}
+					}
+					bufs.push_back(std::move(b));
+					isBufAt.push_back(isBuf ? 1 : 0);
+					uint32_t slot = 0;
+					if (!isBuf)
+					{
+						long long iv = 0;
+						if (const JVal* jv = e.find("value"))
+						{
+							if (jv->type == JVal::NUM) iv = (long long)jv->num;
+							else if (jv->type == JVal::STR) iv = (long long)strtoull(jv->str.c_str(), nullptr, 0);
+						}
+						slot = (uint32_t)iv;
+					}
+					slots.push_back(slot);
+				}
+		if (slots.size() > 8) return ErrJson("too many args (max 8 slots)");
+		// Buffer addresses must be taken AFTER the vector stops growing, or a
+		// reallocation invalidates every pointer already handed to the callee.
+		for (size_t k = 0; k < slots.size(); ++k)
+			if (isBufAt[k]) slots[k] = (uint32_t)(uintptr_t)bufs[k].data();
+
+		bool onGameThread = false;
+		if (const JVal* jg = spec.find("onGameThread"))
+			onGameThread = (jg->type == JVal::BOOL && jg->b);
+		int timeoutMs = 2500;
+		if (const JVal* jt = spec.find("timeout_ms"))
+			if (jt->type == JVal::NUM) timeoutMs = (int)jt->num;
+		if (timeoutMs < 50) timeoutMs = 50;
+		if (timeoutMs > 20000) timeoutMs = 20000;
+
+		uint64_t r = 0;
+		int gtFail = 0;
+		if (onGameThread)
+		{
+			const int gs = D2Gt_Call(fn, cc, slots.data(), (int)slots.size(), ret64 ? 1 : 0, &r, timeoutMs);
+			if (gs <= 0) gtFail = (gs == 0 ? -2 : -3);
+		}
+		else
+		{
+			r = ret64 ? D2Oracle_Call64(fn, cc, slots.data(), (int)slots.size())
+			          : D2Oracle_Call(fn, cc, slots.data(), (int)slots.size());
+		}
+		if (gtFail == -2) return ErrJson("game-thread call timed out");
+		if (gtFail == -3) return ErrJson("game-thread call faulted");
+
+		std::string out = "{\"ok\":true,\"via\":\"";
+		out += via;
+		out += "\",\"address\":" + std::to_string((unsigned int)(uintptr_t)fn);
+		out += ",\"callconv\":" + JStr(spec.s("callconv", "stdcall"));
+		out += ",\"ret_type\":" + JStr(ret);
+		out += ",\"on_game_thread\":" + std::string(onGameThread ? "true" : "false");
+		if (retIsVoid) out += ",\"ret\":null";
+		else           out += ",\"ret\":" + std::to_string(r & retMask);
+		// Read every buffer arg back so out-parameters are observable.
+		out += ",\"args_out\":[";
+		static const char* kHexDigits = "0123456789abcdef";
+		for (size_t k = 0; k < bufs.size(); ++k)
+		{
+			if (k) out += ",";
+			if (!isBufAt[k]) { out += "null"; continue; }
+			std::string hx;
+			hx.reserve(bufs[k].size() * 2);
+			for (uint8_t byte : bufs[k]) { hx += kHexDigits[byte >> 4]; hx += kHexDigits[byte & 0xF]; }
+			out += "\"" + hx + "\"";
+		}
+		out += "]}";
+		return out;
+	}
+
 	// Proves ANY D2MOO reimpl live, not just the coord family. Body spec:
 	//   { "name":"FN", "callconv":"stdcall|cdecl|fastcall|thiscall",
 	//     "ret":"void|i32|u32|ptr",
