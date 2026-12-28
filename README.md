@@ -107,7 +107,28 @@ Start the game with the `-debug` argument.
 For example: `D2.DetoursLauncher -- -debug`.  
 Alternatively, you may set the environment variable `D2_DEBUGGER=1`.
 
-![D2Moo Debugger](./doc/assets/img/D2MooDebugger.png)
+![D2Debugger: patches on the left, the running game at top right, tracked functions below it](./doc/assets/img/D2Debugger-panel.jpg)
+
+What it gives you:
+
+- **You find out whether a rewrite is right by asking the real game.** The original and
+  the reimplementation are called with the same inputs inside the running game, with a
+  verdict for each input.
+- **A rewrite that only looks right gets caught.** Shadow mode runs both on the calls the
+  game itself makes. It has refuted three functions that had passed every chosen input.
+- **An AI agent can test its own work.** An HTTP server inside the game, with an
+  [MCP server](./conformance/d2debugger_mcp/README.md) in front of it, loads a new
+  reimplementation, runs the comparison and returns the result.
+- **You try a new version without restarting the game.** The library of reimplementations
+  reloads while the game runs.
+- **The game, its patches and its functions are in one window.** Play in the panel, switch
+  patches on and off, and see how often each function is called.
+
+Every proof is on record in [proven_functions.jsonl](./conformance/proven_functions.jsonl),
+and the [taxonomy](./conformance/CONFORMANCE_TAXONOMY_V2.md) says what each level means.
+
+Building D2Debugger needs the shared patch core from the `d2-fleet` repository, checked out
+beside this one. That repository is private.
 
 ## Versions
 
