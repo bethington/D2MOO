@@ -1,18 +1,43 @@
 
-# The shared, version-agnostic patch core lives in the SIBLING d2-fleet repo.
-# Override with -DD2FLEET_ROOT=<path> if your checkout is elsewhere; the include
-# below fails loudly (with clone instructions) rather than producing a confusing
-# "cannot open source file d2patch.h" later in the build.
+# The shared, version-agnostic patch core lives in the SIBLING d2-fleet repo,
+# which is not public. Override with -DD2FLEET_ROOT=<path> if your checkout is
+# elsewhere. Without it D2Debugger still builds, minus live patches, virtual
+# input and game-window control (see nocore/D2Debugger.nocore.cpp).
 set(D2FLEET_ROOT "${CMAKE_CURRENT_LIST_DIR}/../../../d2-fleet" CACHE PATH
     "Path to the d2-fleet checkout that owns the shared patch core")
-if(NOT EXISTS "${D2FLEET_ROOT}/cmake/D2FleetPatchCore.cmake")
-  message(FATAL_ERROR
-    "D2Debugger needs the shared patch core from the d2-fleet repository, "
-    "expected at:\n    ${D2FLEET_ROOT}\n\n"
-    "Check out d2-fleet as a sibling of D2MOO, or pass -DD2FLEET_ROOT=<path>.")
+if(EXISTS "${D2FLEET_ROOT}/cmake/D2FleetPatchCore.cmake")
+  set(_d2fleet_found ON)
+else()
+  set(_d2fleet_found OFF)
 endif()
-include(${D2FLEET_ROOT}/cmake/D2FleetPatchCore.cmake)
-d2fleet_require_patch_core()
+option(D2DEBUGGER_WITH_PATCH_CORE
+    "Build D2Debugger with the shared patch core from D2FLEET_ROOT" ${_d2fleet_found})
+
+if(D2DEBUGGER_WITH_PATCH_CORE)
+  # Asked for but absent: fail loudly rather than producing a confusing
+  # "cannot open source file d2patch.h" later in the build.
+  if(NOT _d2fleet_found)
+    message(FATAL_ERROR
+      "D2DEBUGGER_WITH_PATCH_CORE is ON but the patch core was not found at:\n"
+      "    ${D2FLEET_ROOT}\n\n"
+      "Pass -DD2FLEET_ROOT=<path>, or -DD2DEBUGGER_WITH_PATCH_CORE=OFF.")
+  endif()
+  include(${D2FLEET_ROOT}/cmake/D2FleetPatchCore.cmake)
+  d2fleet_require_patch_core()
+  # The ImGui panel over the patch system stays HERE -- it is D2Debugger's UI,
+  # and d2-fleet has its own console.
+  set(D2DEBUGGER_PATCH_SOURCES ${D2FLEET_PATCH_SOURCES} src/D2Debugger.patchpanel.cpp)
+  set(D2DEBUGGER_PATCH_HEADERS ${D2FLEET_PATCH_HEADERS})
+  set(D2DEBUGGER_PATCH_INCLUDE_DIR ${D2FLEET_PATCH_DIR})
+else()
+  message(STATUS "[D2Debugger] building without the shared patch core")
+  set(D2DEBUGGER_PATCH_SOURCES
+    nocore/D2Debugger.nocore.cpp
+    # The in-tree audio capture, otherwise superseded by the core's copy.
+    src/D2Debugger.audiocap.cpp)
+  set(D2DEBUGGER_PATCH_HEADERS nocore/d2patch.h nocore/gamewindow.h nocore/vinput.h)
+  set(D2DEBUGGER_PATCH_INCLUDE_DIR ${CMAKE_CURRENT_LIST_DIR}/nocore)
+endif()
 
 add_library(D2Debugger SHARED
   src/D2Debugger.cpp
@@ -94,10 +119,8 @@ add_library(D2Debugger SHARED
   # slot-allocation logic across two repos is the two-writers-of-one-field shape
   # that has bitten this project three times. ${D2FLEET_PATCH_SOURCES} comes from
   # d2-fleet/cmake/D2FleetPatchCore.cmake, included at the top of this file.
-  ${D2FLEET_PATCH_SOURCES}
-  # The ImGui panel over that system stays HERE -- it is D2Debugger's UI, and
-  # d2-fleet has its own console.
-  src/D2Debugger.patchpanel.cpp
+  # (selected at the top of this file, along with the panel or the stand-ins.)
+  ${D2DEBUGGER_PATCH_SOURCES}
   # Vendored MemoryModule (MPL-2.0) -- in-memory DLL loader for the WS-1
   # reimpl-provider hot-reload with a custom (verified-address) import resolver.
   ${CMAKE_CURRENT_LIST_DIR}/../../external/MemoryModule/MemoryModule.c
@@ -107,14 +130,17 @@ add_library(D2Debugger SHARED
   src/IconsFontAwesome6.h
   
   include/D2Debugger.h
-  ${D2FLEET_PATCH_HEADERS}
+  ${D2DEBUGGER_PATCH_HEADERS}
   include/D2Debugger.patch.common.h
   include/D2Debugger.theme.h
   include/D2Debugger.canvas.h
 )
-target_include_directories(D2Debugger PUBLIC include PRIVATE ${D2FLEET_PATCH_DIR} ${CMAKE_CURRENT_LIST_DIR}/../../external/MemoryModule
+target_include_directories(D2Debugger PUBLIC include PRIVATE ${D2DEBUGGER_PATCH_INCLUDE_DIR} ${CMAKE_CURRENT_LIST_DIR}/../../external/MemoryModule
           ${CMAKE_CURRENT_LIST_DIR}/../../external/stb)
 D2MOO_configure_exports(D2Debugger IGNORE_MISSING_DEF)
+if(D2DEBUGGER_WITH_PATCH_CORE)
+  target_compile_features(D2Debugger PRIVATE cxx_std_17) # the patch core uses C++17
+endif()
 
 target_link_libraries(D2Debugger
   PRIVATE
@@ -190,6 +216,6 @@ set_target_properties(D2MOO_ReimplProvider PROPERTIES OUTPUT_NAME "D2MOO_ReimplP
 # D2MOO_prepare_targets), so the automatic "add tests/ if it exists" convention
 # does not apply here -- wire it explicitly. The test compiles only the pure
 # config .cpp, so it does not drag in this DLL's D2Common/imgui/d3d9 deps.
-if(D2MOO_BUILD_TESTS AND EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/tests)
+if(D2MOO_BUILD_TESTS AND D2DEBUGGER_WITH_PATCH_CORE AND EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/tests)
   add_subdirectory(tests)
 endif()
