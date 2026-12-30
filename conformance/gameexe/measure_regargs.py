@@ -201,7 +201,7 @@ def main() -> int:
 
     # The authored set = everything the byte lane did NOT identify as CRT.
     lib_addrs = set()
-    for b in get("list_bookmarks", limit=10000)["bookmarks"]:
+    for b in get("list_bookmarks")["bookmarks"]:
         if b.get("category") == "Function ID Analyzer":
             lib_addrs.add(b["address"].lower())
     try:

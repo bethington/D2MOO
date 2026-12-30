@@ -81,7 +81,7 @@ def compare(read_at, addr: int, cands) -> tuple:
 
 def main():
     # FID-identified CRT functions in Game.exe (from the Function ID bookmarks)
-    bookmarks = ghidra("list_bookmarks", limit=10000)["bookmarks"]
+    bookmarks = ghidra("list_bookmarks")["bookmarks"]
     fid = []
     for b in bookmarks:
         if b.get("category") == "Function ID Analyzer" and "Single Match" in b.get("comment", ""):
